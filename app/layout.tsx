@@ -5,6 +5,7 @@ import { GeistMono } from "geist/font/mono"
 import { Analytics } from "@vercel/analytics/next"
 import { LenisProvider } from "@/components/providers/lenis-provider"
 import { LoadingScreen } from "@/components/loading-screen"
+import { Snowfall } from "@/components/snowfall"
 import "./globals.css"
 
 const outfit = Outfit({ 
@@ -54,6 +55,7 @@ export default function RootLayout({
       <body className={`${outfit.variable} ${barlowCondensed.variable} ${GeistMono.variable} font-sans antialiased bg-[#0a0a0a] text-zinc-100`}>
         <LoadingScreen />
         <LenisProvider>{children}</LenisProvider>
+        <Snowfall />
         <Analytics />
       </body>
     </html>

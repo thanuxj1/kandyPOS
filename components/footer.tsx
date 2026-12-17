@@ -50,7 +50,7 @@ export function Footer() {
         {/* Logo + copyright */}
         <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-xs text-zinc-500 text-center sm:text-left">
           <a href="#" className="flex items-center group">
-            <BrandLogo className="text-[19px] transition-transform duration-300 group-hover:scale-[1.02]" />
+            <BrandLogo festive className="text-[19px] transition-transform duration-300 group-hover:scale-[1.02]" />
           </a>
           <span className="hidden sm:inline text-zinc-700">·</span>
           <span>© {new Date().getFullYear()} KandyCoder Sri Lanka</span>
