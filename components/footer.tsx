@@ -3,6 +3,7 @@
 import { Heart, Facebook, MessageCircle, Mail, ArrowUp } from "lucide-react"
 import { useEffect, useState } from "react"
 import { useLenis } from "@studio-freight/react-lenis"
+import { BrandLogo } from "@/components/brand-logo"
 
 export function Footer() {
   const lenis = useLenis()
@@ -49,14 +50,10 @@ export function Footer() {
         {/* Logo + copyright */}
         <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-xs text-zinc-500 text-center sm:text-left">
           <a href="#" className="flex items-center group">
-            <span className="font-bold text-white text-[15px] tracking-tight flex items-baseline transition-transform duration-300 group-hover:scale-[1.02]">
-              Kandy
-              <span className="font-light text-white ml-[1px]">pos</span>
-              <sup className="text-[8px] text-zinc-500 ml-0.5">™</sup>
-            </span>
+            <BrandLogo className="text-[19px] transition-transform duration-300 group-hover:scale-[1.02]" />
           </a>
           <span className="hidden sm:inline text-zinc-700">·</span>
-          <span>© {new Date().getFullYear()} Kandy POS Sri Lanka</span>
+          <span>© {new Date().getFullYear()} KandyCoder Sri Lanka</span>
           <span className="hidden sm:inline text-zinc-700">·</span>
           <span className="hidden sm:inline flex items-center gap-1">
             Made with{" "}

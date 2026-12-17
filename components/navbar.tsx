@@ -4,6 +4,7 @@ import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { X, Settings } from "lucide-react"
 import { useLenis } from "@studio-freight/react-lenis"
+import { BrandLogo } from "@/components/brand-logo"
 
 const navItems = [
   { label: "Services",     href: "#services" },
@@ -81,20 +82,7 @@ export function Navbar() {
         >
           {/* ── Logo ── */}
           <a href="#" className="flex items-center shrink-0 group lg:mr-12">
-            <span className="font-bold text-white text-[17px] tracking-tight flex items-baseline gap-[2px]">
-              Kandy
-              <span
-                className="font-light ml-[2px]"
-                style={{
-                  backgroundImage: "linear-gradient(to right,#00b4b0,#7bc832)",
-                  WebkitBackgroundClip: "text",
-                  WebkitTextFillColor: "transparent",
-                }}
-              >
-                POS
-              </span>
-              <sup className="text-[8px] text-zinc-500 ml-0.5">™</sup>
-            </span>
+            <BrandLogo className="text-[22px]" />
           </a>
 
           {/* ── Desktop nav links ── */}
@@ -121,7 +109,7 @@ export function Navbar() {
               <Settings className="w-4 h-4" />
             </a>
             <a
-              href="https://wa.me/94759170323?text=Hi%20KandyPOS%21%20I%27d%20like%20to%20request%20a%20demo%20of%20your%20POS%20system.%20Please%20let%20me%20know%20the%20available%20times.%20Thank%20you%21"
+              href="https://wa.me/94759170323?text=Hi%20KandyCoder%21%20I%27d%20like%20to%20request%20a%20demo%20of%20your%20POS%20system.%20Please%20let%20me%20know%20the%20available%20times.%20Thank%20you%21"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -195,7 +183,7 @@ export function Navbar() {
                   Admin Dashboard
                 </a>
                 <a
-                  href="https://wa.me/94759170323?text=Hi%20KandyPOS%21%20I%27d%20like%20to%20get%20in%20touch%20with%20your%20team.%20Could%20you%20please%20assist%20me%3F%20Thank%20you%21"
+                  href="https://wa.me/94759170323?text=Hi%20KandyCoder%21%20I%27d%20like%20to%20get%20in%20touch%20with%20your%20team.%20Could%20you%20please%20assist%20me%3F%20Thank%20you%21"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setMobileOpen(false)}

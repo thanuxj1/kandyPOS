@@ -346,7 +346,7 @@ export default function AdminDashboard() {
               <Lock className="w-5 h-5 text-black" />
             </div>
             <div>
-              <h2 className="text-xl font-bold text-white">KandyPOS™ Admin Portal</h2>
+              <h2 className="text-xl font-bold text-white">KandyCoder Admin Portal</h2>
               <p className="text-zinc-500 text-xs mt-1">Enter password to manage site catalog and settings</p>
             </div>
           </div>
@@ -395,7 +395,7 @@ export default function AdminDashboard() {
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-zinc-850 pb-6">
           <div>
             <span className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-widest">Administrator Controls</span>
-            <h1 className="text-3xl font-extrabold text-white mt-1">Kandy POS Dashboard</h1>
+            <h1 className="text-3xl font-extrabold text-white mt-1">KandyCoder Dashboard</h1>
           </div>
           <div className="flex items-center gap-3">
             <a href="/">

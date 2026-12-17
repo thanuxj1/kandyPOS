@@ -3,6 +3,7 @@
 import { motion, useInView } from "framer-motion"
 import { useRef } from "react"
 import { Button } from "@/components/ui/button"
+import { BrandLogo } from "@/components/brand-logo"
 
 export function FinalCTA() {
   const ref = useRef(null)
@@ -33,7 +34,7 @@ export function FinalCTA() {
           </h2>
 
           <a
-            href="https://wa.me/94759170323?text=Hi%20KandyPOS%21%20I%27d%20like%20to%20request%20a%20demo%20of%20your%20POS%20system.%20Please%20let%20me%20know%20the%20available%20times.%20Thank%20you%21"
+            href="https://wa.me/94759170323?text=Hi%20KandyCoder%21%20I%27d%20like%20to%20request%20a%20demo%20of%20your%20POS%20system.%20Please%20let%20me%20know%20the%20available%20times.%20Thank%20you%21"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -43,12 +44,8 @@ export function FinalCTA() {
               style={{ background: "linear-gradient(to right, #00b4b0, #7bc832)" }}
             >
               <div className="flex items-center gap-3">
-                {/* Kandy POS Brand Logo */}
-                <span className="flex items-baseline text-white tracking-tight">
-                  <span className="font-bold text-lg">Kandy</span>
-                  <span className="font-light text-lg">POS</span>
-                  <sup className="text-[8px] opacity-70 ml-0.5">™</sup>
-                </span>
+                {/* KandyCoder brand logo */}
+                <BrandLogo variant="white" className="text-xl" />
                 <div className="w-[1px] h-4 bg-white/30 mx-1" />
                 Request a Demo
               </div>

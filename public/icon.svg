@@ -1,19 +1,11 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="bgGradient" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0ea5e9" />
-      <stop offset="100%" stop-color="#84cc16" />
+    <linearGradient id="kc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7bc832"/>
     </linearGradient>
-    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.3"/>
-    </filter>
   </defs>
-  <rect width="512" height="512" fill="url(#bgGradient)"/>
-  
-  <text x="256" y="276" text-anchor="middle" font-family="Arial, sans-serif" fill="white" filter="url(#dropShadow)">
-    <tspan font-weight="900" font-size="110" letter-spacing="-2">Kandy</tspan>
-    <tspan font-weight="300" font-size="80" letter-spacing="2">POS</tspan>
-  </text>
-  <text x="445" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-weight="300" font-size="20" fill="white" filter="url(#dropShadow)">TM</text>
-  <circle cx="445" cy="203" r="14" fill="none" stroke="white" stroke-width="1.5" filter="url(#dropShadow)"/>
+  <rect width="64" height="64" rx="14" fill="#0a0a0a"/>
+  <path fill="url(#kc)" d="M19 13h9v15.5L37.5 13H48L36.6 30.6 49 51H38.6l-8-13.6L28 41.3V51h-9z"/>
 </svg>

@@ -223,10 +223,10 @@ export function LoadingScreen() {
       const startScramble = () => {
         if (cancelled) return
         
-        scrambler.setText("KANDY POS").then(() => {
+        scrambler.setText("KANDYCODER").then(() => {
           if (typeof window !== "undefined" && !cancelled) {
             clearTimeout(failsafeTimeout)
-            // Immediately after KANDY POS settles, start fade out
+            // Immediately after KANDYCODER settles, start fade out
             setTimeout(() => setFadeOut(true), 200)
             setTimeout(() => setVisible(false), 700)
           }
@@ -303,14 +303,14 @@ export function LoadingScreen() {
         {/* Scrambling Title */}
         <h1 
           ref={titleRef}
-          className="font-black text-[9.5vw] sm:text-6xl md:text-8xl text-white text-center select-none whitespace-nowrap"
+          className="font-brand font-bold text-[13vw] sm:text-7xl md:text-9xl text-white text-center select-none whitespace-nowrap"
           style={{ 
             textShadow: "0 0 40px rgba(0,0,0,0.8)",
             letterSpacing: "-0.02em"
           }}
           aria-label="Hero title"
         >
-          KANDY POS
+          KANDYCODER
         </h1>
       </div>
     </div>
