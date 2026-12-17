@@ -4,158 +4,168 @@
   "title": "Design System: KandyCoder",
   "extensions": {
     "colorMeta": {
-      "cover": { "role": "primary", "displayName": "Bottle-Green Cover", "canonical": "#14251a", "tonalRamp": ["#0a140d", "#14251a", "#1f3727", "#2f4d39", "#4a6a55", "#6f8d79", "#a3bba9", "#dfe9e1"] },
-      "cover-deep": { "role": "primary", "displayName": "Deep Cover", "canonical": "#0f1d14", "tonalRamp": ["#07100a", "#0f1d14", "#192c20", "#284230", "#41604b", "#668571", "#9ab3a1", "#dbe6de"] },
-      "cover-line": { "role": "primary", "displayName": "Cover Seam", "canonical": "#2a4133", "tonalRamp": ["#13201a", "#1f3127", "#2a4133", "#3c5747", "#577261", "#7b9584", "#a9bfb0", "#e0e9e3"] },
-      "mist": { "role": "neutral", "displayName": "Mist", "canonical": "#b8c7b8", "tonalRamp": ["#1f2a1f", "#344234", "#4e5e4e", "#6c7d6c", "#8fa08f", "#b8c7b8", "#d4dfd4", "#eef3ee"] },
-      "paper": { "role": "neutral", "displayName": "Bill Paper", "canonical": "#fbfbf7", "tonalRamp": ["#262622", "#3f3f3a", "#5d5d57", "#7f7f78", "#a3a39c", "#c9c9c2", "#ebebe6", "#fbfbf7"] },
-      "ink": { "role": "neutral", "displayName": "Counter Ink", "canonical": "#1d2230", "tonalRamp": ["#1d2230", "#2a3042", "#3d4559", "#575f75", "#777f94", "#9ba2b4", "#c4c9d5", "#eceef3"] },
-      "ink-lift": { "role": "neutral", "displayName": "Ink Lift", "canonical": "#2a3042", "tonalRamp": ["#1d2230", "#2a3042", "#3d4559", "#575f75", "#777f94", "#9ba2b4", "#c4c9d5", "#eceef3"] },
-      "carbon": { "role": "secondary", "displayName": "Carbon Blue", "canonical": "#2b4bb0", "tonalRamp": ["#111d47", "#1b2f72", "#2b4bb0", "#4a68c8", "#7189d6", "#9cade3", "#c8d2f0", "#eef1fb"] },
-      "duplicate": { "role": "secondary", "displayName": "Duplicate Pink", "canonical": "#e8b9c4", "tonalRamp": ["#3d2128", "#5e3540", "#81505c", "#a6707d", "#c993a0", "#e8b9c4", "#f2d5dc", "#fbf0f2"] },
-      "leaf": { "role": "tertiary", "displayName": "Leaf", "canonical": "#7bc832", "tonalRamp": ["#1d330a", "#2f5211", "#45771a", "#5c9d24", "#7bc832", "#9fd96a", "#c9e6a6", "#eef8e3"] }
+      "night": { "role": "neutral", "displayName": "Night", "canonical": "#141614", "tonalRamp": ["#0a0b0a", "#141614", "#1b1e1b", "#2c312c", "#4a514a", "#727a70", "#a2aaa0", "#eef1ec"] },
+      "night-2": { "role": "neutral", "displayName": "Night 2", "canonical": "#1b1e1b", "tonalRamp": ["#0a0b0a", "#141614", "#1b1e1b", "#2c312c", "#4a514a", "#727a70", "#a2aaa0", "#eef1ec"] },
+      "panel": { "role": "neutral", "displayName": "Panel", "canonical": "#202420", "tonalRamp": ["#0a0b0a", "#141614", "#202420", "#2c312c", "#4a514a", "#727a70", "#a2aaa0", "#eef1ec"] },
+      "rule": { "role": "neutral", "displayName": "Rule", "canonical": "#2c312c", "tonalRamp": ["#141614", "#202420", "#2c312c", "#3e463e", "#5a625a", "#7d867b", "#a2aaa0", "#eef1ec"] },
+      "snow": { "role": "neutral", "displayName": "Snow", "canonical": "#eef1ec", "tonalRamp": ["#262925", "#3f433e", "#5d625b", "#7f857d", "#a2aaa0", "#c8cec5", "#e3e7e0", "#eef1ec"] },
+      "fog": { "role": "neutral", "displayName": "Fog", "canonical": "#a2aaa0", "tonalRamp": ["#262925", "#3f433e", "#5d625b", "#7f857d", "#a2aaa0", "#c8cec5", "#e3e7e0", "#f4f6f2"] },
+      "leaf": { "role": "primary", "displayName": "Leaf", "canonical": "#7bc832", "tonalRamp": ["#0f140c", "#26361a", "#45771a", "#5c9d24", "#7bc832", "#9be04f", "#c9e6a6", "#eef8e3"] },
+      "leaf-bright": { "role": "primary", "displayName": "Leaf Bright", "canonical": "#9be04f", "tonalRamp": ["#0f140c", "#26361a", "#45771a", "#5c9d24", "#7bc832", "#9be04f", "#c9e6a6", "#eef8e3"] },
+      "leaf-ink": { "role": "primary", "displayName": "Leaf Ink", "canonical": "#0f140c", "tonalRamp": ["#0f140c", "#26361a", "#45771a", "#5c9d24", "#7bc832", "#9be04f", "#c9e6a6", "#eef8e3"] },
+      "leaf-deep": { "role": "primary", "displayName": "Leaf Deep", "canonical": "#26361a", "tonalRamp": ["#0f140c", "#26361a", "#45771a", "#5c9d24", "#7bc832", "#9be04f", "#c9e6a6", "#eef8e3"] },
+      "screen": { "role": "neutral", "displayName": "Screen", "canonical": "#f5f6f3", "tonalRamp": ["#1a1d1a", "#3a3e38", "#5e635b", "#878c83", "#b2b7ad", "#e3e6df", "#eef0eb", "#f5f6f3"] },
+      "screen-line": { "role": "neutral", "displayName": "Screen Line", "canonical": "#e3e6df", "tonalRamp": ["#1a1d1a", "#3a3e38", "#5e635b", "#878c83", "#b2b7ad", "#e3e6df", "#eef0eb", "#f5f6f3"] },
+      "screen-ink": { "role": "neutral", "displayName": "Screen Ink", "canonical": "#1a1d1a", "tonalRamp": ["#1a1d1a", "#3a3e38", "#5e635b", "#878c83", "#b2b7ad", "#e3e6df", "#eef0eb", "#f5f6f3"] },
+      "bezel": { "role": "neutral", "displayName": "Bezel", "canonical": "#0d0f0d", "tonalRamp": ["#0d0f0d", "#141614", "#1b1e1b", "#2c312c", "#4a514a", "#727a70", "#a2aaa0", "#eef1ec"] }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "The single hero headline, uppercase Barlow Condensed." },
-      "headline": { "displayName": "Headline", "purpose": "One per section, uppercase, balanced wrap." },
-      "title": { "displayName": "Title", "purpose": "Order-sheet title, demo system names, step names, stamps." },
-      "hand": { "displayName": "Hand", "purpose": "Anything the customer writes: order lines, inputs, dates, numerals, the carbon copy." },
-      "body": { "displayName": "Body", "purpose": "Section intros, 18px (20px on large screens)." },
-      "body-sm": { "displayName": "Body Small", "purpose": "Row descriptions and step copy." },
-      "label": { "displayName": "Label", "purpose": "Printed field labels and register column heads." }
+      "display": { "displayName": "Display", "purpose": "The hero headline only; second clause in leaf; words rise in one by one." },
+      "headline": { "displayName": "Headline", "purpose": "One centred heading per section." },
+      "title": { "displayName": "Title", "purpose": "Service, step and demo names (22px on demo cards)." },
+      "lead": { "displayName": "Lead", "purpose": "The hero sub-line, 17px rising to 18px from 640px, fog." },
+      "body": { "displayName": "Body", "purpose": "Section intros and FAQ answers in fog." },
+      "body-sm": { "displayName": "Body Small", "purpose": "Card, tile and step copy; nav links." },
+      "label": { "displayName": "Label", "purpose": "Leaf uppercase demo category on cards." },
+      "brand": { "displayName": "Brand", "purpose": "The KANDYCODER wordmark only." }
     },
-    "shadows": [],
+    "shadows": [
+      { "name": "stage-drop", "value": "0 40px 80px -30px #000", "purpose": "The hero device frame." },
+      { "name": "stage-drop-sm", "value": "0 20px 40px -10px #000", "purpose": "Windows inside demo-card art." },
+      { "name": "leaf-lift", "value": "0 10px 24px -6px rgba(123,200,50,0.5)", "purpose": "The raised WhatsApp button in the app bar." },
+      { "name": "leaf-glow", "value": "radial-gradient(closest-side, rgba(123,200,50,0.14 to 0.22), transparent)", "purpose": "Behind the hero device (with blur-3xl), the closing CTA and the 404 page." },
+      { "name": "inset-ring", "value": "inset 0 0 0 1px var(--color-rule)", "purpose": "Outlines ghost buttons, icon buttons, tabs and icon tiles; 2px rule, then 2px leaf, on step numbers." },
+      { "name": "glass", "value": "night/80 + backdrop-filter blur(12px); night-2/90 + blur(16px)", "purpose": "Sticky header; app bar." }
+    ],
     "motion": [
-      { "name": "pen-tick", "value": "stroke-dashoffset 300ms ease-out", "purpose": "Draws the handwritten tick when an order line is chosen." },
-      { "name": "tear-off", "value": "transform, opacity 500ms cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The order sheet's perforated top edge lifts and fades when the order is sent." },
-      { "name": "stamp-settle", "value": "transform 150ms (rotate -2deg to 0)", "purpose": "A demo stamp straightens on row hover." },
-      { "name": "send-dot", "value": "transform 150ms (scale 1 to 1.25)", "purpose": "The leaf dot grows on send-button hover." },
-      { "name": "colour-shift", "value": "color, background-color, border-color 150ms", "purpose": "Hover states on links and buttons." },
-      { "name": "reduced-motion", "value": "transition: none; scroll-behavior: auto", "purpose": "All motion switches off under prefers-reduced-motion." }
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The one curve for every movement." },
+      { "name": "kc-rise", "value": "opacity 0 to 1, translateY(0.5em) to 0, 0.9s ease-out-expo; 60ms per hero word, blocks at 0.5s, 0.65s, 0.8s", "purpose": "Hero entrance." },
+      { "name": "kc-reveal", "value": "opacity 0 to 1, translateY(28px) to 0, 0.9s ease-out-expo, once at 15% visibility (IntersectionObserver sets data-in); hidden only when scripting is enabled", "purpose": "Sections arriving on scroll." },
+      { "name": "showcase-swap", "value": "opacity and scale(1.02 to 1) 700ms ease-out-expo; dwell 3600ms", "purpose": "Device showcase screen change." },
+      { "name": "kc-tab-progress", "value": "width 0 to 100% linear over the dwell", "purpose": "Leaf bar under the active showcase tab while autoplay runs." },
+      { "name": "kc-bar-fill", "value": "width 0 to var(--w), 1.2s ease-out-expo, 0.3s delay", "purpose": "Progress bars in the LMS mock screen." },
+      { "name": "kc-msg", "value": "opacity and translateY(8px) 0.5s ease-out-expo, 0.5s stagger", "purpose": "Chat bubbles arriving in the WhatsApp mock screen." },
+      { "name": "steps-draw", "value": "height/width 0 to 100%, 1600ms ease-out-expo; numbers light 400ms apart", "purpose": "The steps line drawing itself on reveal." },
+      { "name": "kc-marquee", "value": "translateX(-50%) 32s linear infinite; paused on hover/focus", "purpose": "Business-type strip under the hero." },
+      { "name": "app-bar-slide", "value": "translateY 500ms ease-out-expo after 200px scroll", "purpose": "Phone bottom menu entrance." },
+      { "name": "accordion", "value": "grid-template-rows 0fr to 1fr 400ms ease-out-expo; icon rotate 45deg 300ms", "purpose": "FAQ open and close." },
+      { "name": "press", "value": "scale 0.97 (buttons), 0.95 (app-bar action)", "purpose": "Active feedback on leaf buttons." },
+      { "name": "reduced-motion", "value": "animation: none; transition: none; reveals shown; showcase never autoplays; carousel scrolls instantly; scroll-behavior: auto", "purpose": "All motion off under prefers-reduced-motion." }
     ],
     "breakpoints": [
       { "name": "sm", "value": "640px" },
       { "name": "md", "value": "768px" },
-      { "name": "lg", "value": "1024px" },
-      { "name": "xl", "value": "1280px" }
-    ],
-    "textures": [
-      { "name": "ruled", "value": "linear-gradient(to bottom, transparent calc(100% - 1px), rgb(43 75 176 / 0.22) calc(100% - 1px))", "purpose": "Carbon rule under each order line and register row." },
-      { "name": "perforation", "value": "radial-gradient(circle at 7px 7px, var(--hole) 3.5px, transparent 4px) 18px 14px repeat-x; height 14px", "purpose": "Horizontal tear line; --hole is the material on the other side." },
-      { "name": "stub-perf", "value": "radial-gradient(circle at 7px 9px, #14251a 3.5px, transparent 4px) 14px 18px repeat-y right top", "purpose": "Vertical tear line between side-by-side stubs." },
-      { "name": "stamp-ink", "value": "SVG filter: feTurbulence fractalNoise 0.9 + feDisplacementMap scale 1.6 + speckled alpha", "purpose": "Uneven rubber-stamp edges on .stamp elements." }
+      { "name": "lg", "value": "1024px" }
     ],
     "focus": [
-      { "name": "focus-cover", "value": "outline: 2px solid #7bc832; outline-offset: 3px", "purpose": "Keyboard focus on the dark cover." },
-      { "name": "focus-paper", "value": "outline-color: #2b4bb0", "purpose": "Keyboard focus inside .paper sheets." }
+      { "name": "focus-ring", "value": "outline: 2px solid #7bc832; outline-offset: 3px", "purpose": "Global :focus-visible on every surface." },
+      { "name": "selection", "value": "background #7bc832; color #0f140c", "purpose": "Text selection." }
+    ],
+    "accessibility": [
+      { "name": "contrast", "value": "fog/night 7.6:1, fog/panel 6.6:1, leaf-ink/leaf 9.0:1, leaf/night 8.8:1", "purpose": "Measured text contrast." },
+      { "name": "targets", "value": ">= 44px", "purpose": "All phone tap targets." },
+      { "name": "overflow", "value": "no horizontal scroll at 320px", "purpose": "Page clips overflow-x; rails scroll inside themselves." }
     ]
   },
   "components": [
     {
-      "name": "Send Button",
+      "name": "Primary Button",
       "kind": "button",
-      "refersTo": "button-send",
-      "description": "The only solid button: opens WhatsApp with the order. Leaf dot leads the label.",
-      "html": "<button class=\"ds-send\"><span class=\"ds-dot\"></span>Send order on WhatsApp</button>",
-      "css": ".ds-send { display:flex; align-items:center; justify-content:center; gap:12px; width:100%; height:56px; padding:0 24px; background:#1d2230; color:#fbfbf7; border:0; border-radius:0; font:700 18px/1 'Atkinson Hyperlegible', system-ui, sans-serif; cursor:pointer; transition:background-color .15s; } .ds-send .ds-dot { width:12px; height:12px; border-radius:9999px; background:#7bc832; transition:transform .15s; } .ds-send:hover { background:#2a3042; } .ds-send:hover .ds-dot { transform:scale(1.25); } .ds-send:active { transform:translateY(1px); } .ds-send:focus-visible { outline:2px solid #2b4bb0; outline-offset:3px; }"
+      "refersTo": "button-primary",
+      "description": "Solid leaf action; opens WhatsApp. Hover leaf-bright, press 0.97.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z\"/></svg>Get a free demo on WhatsApp</a>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; gap:10px; height:52px; padding:0 24px; background:#7bc832; color:#0f140c; border:0; border-radius:0; font:600 16px/1 Inter, system-ui, sans-serif; text-decoration:none; transition:background-color .2s, transform .2s; } .ds-btn-primary:hover { background:#9be04f; } .ds-btn-primary:active { transform:scale(.97); } .ds-btn-primary:focus-visible { outline:2px solid #7bc832; outline-offset:3px; }"
     },
     {
-      "name": "Call Button",
+      "name": "Ghost Button",
       "kind": "button",
-      "refersTo": "button-call",
-      "description": "Secondary action on paper: outlined ink, turns carbon on hover.",
-      "html": "<a class=\"ds-call\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"/></svg>Call +94 75 917 0323</a>",
-      "css": ".ds-call { display:flex; align-items:center; justify-content:center; gap:12px; height:64px; padding:0 20px; background:#fbfbf7; color:#1d2230; border:2px solid #1d2230; border-radius:0; font:700 18px/1 'Atkinson Hyperlegible', system-ui, sans-serif; text-decoration:none; transition:color .15s, border-color .15s; } .ds-call:hover { color:#2b4bb0; border-color:#2b4bb0; } .ds-call:focus-visible { outline:2px solid #2b4bb0; outline-offset:3px; } .ds-call:active { transform:translateY(1px); }"
+      "refersTo": "button-ghost",
+      "description": "Secondary action: snow text in an inset rule ring; hover fills panel.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">See our systems<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M12 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:8px; height:52px; padding:0 24px; background:transparent; color:#eef1ec; border-radius:0; box-shadow:inset 0 0 0 1px #2c312c; font:600 16px/1 Inter, system-ui, sans-serif; text-decoration:none; transition:background-color .15s; } .ds-btn-ghost:hover { background:#202420; } .ds-btn-ghost:active { background:#1b1e1b; } .ds-btn-ghost:focus-visible { outline:2px solid #7bc832; outline-offset:3px; }"
     },
     {
-      "name": "Order Line",
-      "kind": "custom",
-      "refersTo": "order-line",
-      "description": "A ruled, tickable line on the order sheet; ticking draws a carbon pen tick.",
-      "html": "<button class=\"ds-line\" role=\"checkbox\" aria-checked=\"true\"><span class=\"ds-no\">1</span><span class=\"ds-box\"><svg viewBox=\"0 0 28 24\"><path d=\"M3 13 C6 15 8 18 10 21 C14 13 19 6 26 2\"/></svg></span><span class=\"ds-entry\">POS &amp; billing</span><span class=\"ds-note\">Shops, cafes, restaurants</span></button>",
-      "css": ".ds-line { display:grid; grid-template-columns:24px 32px 1fr auto; align-items:center; column-gap:8px; width:100%; min-height:50px; padding:6px 0; background:#fbfbf7 linear-gradient(to bottom, transparent calc(100% - 1px), rgb(43 75 176 / .22) calc(100% - 1px)); border:0; text-align:left; cursor:pointer; } .ds-no { font:400 14px 'Atkinson Hyperlegible', sans-serif; color:rgb(29 34 48 / .7); } .ds-box { position:relative; width:18px; height:18px; border:1.5px solid rgb(29 34 48 / .7); background:#fbfbf7; transition:border-color .15s; } .ds-box svg { position:absolute; left:-4px; top:-8px; width:32px; height:32px; overflow:visible; } .ds-box path { fill:none; stroke:#2b4bb0; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:40; stroke-dashoffset:40; transition:stroke-dashoffset .3s ease-out; } .ds-line[aria-checked=true] .ds-box path { stroke-dashoffset:0; } .ds-entry { font:500 28px/1.25 Caveat, cursive; color:rgb(43 75 176 / .8); } .ds-line[aria-checked=true] .ds-entry, .ds-line:hover .ds-entry { color:#2b4bb0; } .ds-line:hover .ds-box { border-color:#2b4bb0; } .ds-note { font:400 14px 'Atkinson Hyperlegible', sans-serif; color:rgb(29 34 48 / .7); text-align:right; } .ds-line:focus-visible { outline:2px solid #2b4bb0; outline-offset:3px; } .ds-line:active .ds-box { transform:translateY(1px); }"
-    },
-    {
-      "name": "Handwritten Input",
-      "kind": "input",
-      "refersTo": "input-handwritten",
-      "description": "Underline-only field; the entry is written in Caveat carbon.",
-      "html": "<label class=\"ds-field\"><span>Your name</span><input placeholder=\"Write your name\"></label>",
-      "css": ".ds-field { display:block; background:#fbfbf7; } .ds-field span { font:700 12px/1.33 'Atkinson Hyperlegible', sans-serif; letter-spacing:.05em; text-transform:uppercase; color:rgb(29 34 48 / .7); } .ds-field input { display:block; width:100%; height:44px; margin-top:2px; padding:0; border:0; border-bottom:2px solid rgb(29 34 48 / .8); background:transparent; font:500 26px Caveat, cursive; color:#2b4bb0; outline:none; } .ds-field input::placeholder { font:400 16px 'Atkinson Hyperlegible', sans-serif; color:rgb(29 34 48 / .7); } .ds-field input:hover { border-bottom-color:#1d2230; } .ds-field input:focus, .ds-field input:focus-visible { border-bottom-color:#2b4bb0; } .ds-field input:active { border-bottom-color:#2b4bb0; }"
-    },
-    {
-      "name": "Stamp",
+      "name": "Showcase Tabs",
       "kind": "chip",
-      "refersTo": "stamp",
-      "description": "Rubber-stamp status mark: Free, Open live demo, Ask for access, Sent.",
-      "html": "<a class=\"ds-stamp\" href=\"#\">Open live demo</a>",
-      "css": ".ds-stamp { display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border:2px solid #2b4bb0; border-radius:0; color:#2b4bb0; background:transparent; font:700 20px/1 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform:uppercase; text-decoration:none; transform:rotate(-2deg); transition:transform .15s; } .ds-stamp:hover { transform:rotate(0); } .ds-stamp:focus-visible { outline:2px solid #2b4bb0; outline-offset:3px; } .ds-stamp:active { transform:rotate(0) translateY(1px); }"
+      "refersTo": "showcase-tab",
+      "description": "Square 44px tabs under the device screen; active one carries a leaf progress bar.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab\" aria-pressed=\"true\">POS &amp; billing<span></span></button><button class=\"ds-tab\" aria-pressed=\"false\">Online shop</button><button class=\"ds-tab\" aria-pressed=\"false\">LMS</button></div>",
+      "css": ".ds-tabs { display:flex; gap:6px; padding:16px; background:#141614; } .ds-tab { position:relative; overflow:hidden; height:44px; padding:0 14px; background:transparent; border:0; border-radius:0; box-shadow:inset 0 0 0 1px #2c312c; color:#a2aaa0; font:400 14px Inter, system-ui, sans-serif; cursor:pointer; transition:color .15s; } .ds-tab:hover, .ds-tab[aria-pressed=true] { color:#eef1ec; } .ds-tab span { position:absolute; left:0; bottom:0; height:2px; width:60%; background:#7bc832; } .ds-tab:active { color:#eef1ec; } .ds-tab:focus-visible { outline:2px solid #7bc832; outline-offset:3px; }"
     },
     {
-      "name": "Demo Register Row",
+      "name": "Demo Card",
       "kind": "card",
-      "refersTo": "order-line",
-      "description": "One filed demo on the pink duplicate register: number, name, description, stamp.",
-      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-rno\">1</span><span class=\"ds-rname\">Hotel POS System</span><span class=\"ds-rdesc\">POS with ERP modules and room reservations.</span><span class=\"ds-rstamp\">Open live demo</span></a>",
-      "css": ".ds-row { display:grid; grid-template-columns:56px 1.1fr 1.6fr 190px; align-items:center; gap:24px; padding:24px 32px; background:#e8b9c4 linear-gradient(to bottom, transparent calc(100% - 1px), rgb(43 75 176 / .22) calc(100% - 1px)); color:#1d2230; text-decoration:none; } .ds-rno { font:500 28px/1 Caveat, cursive; color:#2b4bb0; } .ds-rname { font:700 30px/1 'Barlow Condensed', sans-serif; text-transform:uppercase; transition:color .15s; } .ds-row:hover .ds-rname { color:#2b4bb0; } .ds-rdesc { font:400 16px/1.625 'Atkinson Hyperlegible', sans-serif; color:rgb(29 34 48 / .85); } .ds-rstamp { justify-self:end; padding:6px 12px; border:2px solid #2b4bb0; color:#2b4bb0; font:700 20px/1 'Barlow Condensed', sans-serif; text-transform:uppercase; transform:rotate(-2deg); transition:transform .15s; } .ds-row:hover .ds-rstamp { transform:rotate(0); } .ds-row:focus-visible { outline:2px solid #2b4bb0; outline-offset:3px; } .ds-row:active .ds-rstamp { transform:translateY(1px); }"
+      "refersTo": "demo-card",
+      "description": "Swipe card for one demo system: mini screen, leaf category, title, action line.",
+      "html": "<a class=\"ds-demo\" href=\"#\"><div class=\"ds-art\"><div class=\"ds-win\"></div></div><div class=\"ds-body\"><span class=\"ds-cat\">Retail</span><h3>Hotel POS System</h3><p>POS with ERP modules and room reservations.</p><span class=\"ds-go\">Open live demo <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></span></div></a>",
+      "css": ".ds-demo { display:flex; flex-direction:column; width:340px; background:#202420; border:1px solid #2c312c; border-radius:0; color:#eef1ec; text-decoration:none; transition:border-color .3s; } .ds-demo:hover { border-color:#3e463e; } .ds-art { height:160px; background:#0d0f0d; display:grid; place-items:center; } .ds-win { width:70%; height:70%; background:#f5f6f3; border-radius:8px; box-shadow:0 20px 40px -10px #000; } .ds-body { display:flex; flex-direction:column; gap:8px; padding:20px; } .ds-cat { font:600 12px Inter, sans-serif; letter-spacing:.06em; text-transform:uppercase; color:#7bc832; } .ds-body h3 { margin:0; font:600 22px/1.3 'Inter Tight', Inter, sans-serif; letter-spacing:-0.02em; } .ds-body p { margin:0; font:400 15px/1.5 Inter, sans-serif; color:#a2aaa0; } .ds-go { display:flex; align-items:center; gap:8px; min-height:44px; font:600 15px Inter, sans-serif; } .ds-go svg { transition:transform .3s; } .ds-demo:hover .ds-go svg { transform:translate(2px,-2px); } .ds-demo:active { border-color:#7bc832; } .ds-demo:focus-visible { outline:2px solid #7bc832; outline-offset:3px; }"
     },
     {
-      "name": "Perforated Slip",
+      "name": "Service Tile",
       "kind": "card",
-      "refersTo": "button-call",
-      "description": "A paper sheet with a perforated top edge sitting on the cover.",
-      "html": "<div class=\"ds-cover\"><div class=\"ds-slip\"><div class=\"ds-perf\"></div><h2>Tell us what your business needs.</h2></div></div>",
-      "css": ".ds-cover { background:#14251a; padding:32px; } .ds-slip { background:#fbfbf7; color:#1d2230; } .ds-perf { height:14px; background-image:radial-gradient(circle at 7px 7px, #14251a 3.5px, transparent 4px); background-size:18px 14px; background-repeat:repeat-x; } .ds-slip h2 { margin:0; padding:32px 40px 40px; font:800 56px/0.9 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform:uppercase; } .ds-slip:hover, .ds-slip:focus-visible, .ds-slip:active { outline:none; }"
+      "refersTo": "service-tile",
+      "description": "Night tile with a leaf icon tile; the grid's last cell is the leaf CTA tile.",
+      "html": "<ul class=\"ds-grid\"><li class=\"ds-tile\"><span class=\"ds-ico\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"3\" width=\"20\" height=\"14\"/><path d=\"M8 21h8M12 17v4\"/></svg></span><h3>POS &amp; billing</h3><p>Fast billing for shops, cafes, restaurants and hotels.</p></li><li class=\"ds-tile ds-tile-cta\"><span class=\"ds-ico\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M5 12h14M12 5l7 7-7 7\"/></svg></span><h3>Not sure what you need?</h3><p>Tell us about your day. We'll suggest what helps.</p></li></ul>",
+      "css": ".ds-grid { display:grid; grid-template-columns:repeat(2, 260px); gap:1px; margin:0; padding:0; list-style:none; background:#2c312c; border:1px solid #2c312c; } .ds-tile { display:flex; flex-direction:column; gap:10px; min-height:220px; padding:22px; background:#141614; color:#eef1ec; transition:background-color .3s; } .ds-tile:hover { background:#1b1e1b; } .ds-ico { display:grid; place-items:center; width:44px; height:44px; background:#202420; color:#7bc832; box-shadow:inset 0 0 0 1px #2c312c; } .ds-tile h3 { margin:8px 0 0; font:600 20px/1.4 'Inter Tight', Inter, sans-serif; letter-spacing:-0.02em; } .ds-tile p { margin:0; font:400 15px/1.5 Inter, sans-serif; color:#a2aaa0; } .ds-tile-cta, .ds-tile-cta:hover { background:#7bc832; color:#0f140c; cursor:pointer; } .ds-tile-cta .ds-ico { background:#0f140c; box-shadow:none; } .ds-tile-cta p { color:#26361a; } .ds-tile-cta:active { background:#9be04f; } .ds-tile-cta:focus-visible { outline:2px solid #7bc832; outline-offset:3px; }"
     },
     {
-      "name": "Site Navigation",
+      "name": "Site Header",
       "kind": "nav",
-      "refersTo": "nav-call",
-      "description": "Cover bar: gradient wordmark, mist links, seam-bordered call link.",
-      "html": "<nav class=\"ds-nav\"><span class=\"ds-logo\">KandyCoder</span><a href=\"#\">What we build</a><a href=\"#\">Our work</a><a class=\"ds-navcall\" href=\"#\">+94 75 917 0323</a></nav>",
-      "css": ".ds-nav { display:flex; align-items:center; gap:36px; height:80px; padding:0 32px; background:#14251a; border-bottom:1px solid #2a4133; } .ds-logo { margin-right:auto; font:700 32px/1 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform:uppercase; letter-spacing:-0.01em; background-image:linear-gradient(90deg,#ffffff 0%,#ffffff 12%,#c9e6a6 45%,#7bc832 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; } .ds-nav a { font:400 16px 'Atkinson Hyperlegible', sans-serif; color:#b8c7b8; text-decoration:none; text-underline-offset:6px; transition:color .15s; } .ds-nav a:hover { color:#fbfbf7; text-decoration:underline; } .ds-nav a:focus-visible { outline:2px solid #7bc832; outline-offset:3px; } .ds-nav .ds-navcall { padding:10px 16px; border:1px solid #2a4133; color:#fbfbf7; font-weight:700; } .ds-nav .ds-navcall:hover { border-color:#fbfbf7; text-decoration:none; } .ds-nav a:active { transform:translateY(1px); }"
+      "refersTo": "site-header",
+      "description": "Leaf announcement bar over a sticky blurred 64px header with logo, fog links and leaf CTA.",
+      "html": "<div class=\"ds-head\"><a class=\"ds-ann\" href=\"#\"><b>FREE</b>See your system working before you pay anything</a><nav class=\"ds-nav\"><span class=\"ds-logo\">KandyCoder</span><a href=\"#\">Our work</a><a href=\"#\">What we build</a><a class=\"ds-cta\" href=\"#\">Get a free demo</a></nav></div>",
+      "css": ".ds-head { background:#141614; } .ds-ann { display:block; padding:10px 16px; background:#7bc832; color:#0f140c; text-align:center; font:500 14px Inter, sans-serif; text-decoration:none; transition:background-color .15s; } .ds-ann:hover { background:#9be04f; } .ds-ann b { margin-right:8px; padding:2px 6px; background:#0f140c; color:#7bc832; font-size:11px; letter-spacing:.05em; } .ds-nav { display:flex; align-items:center; gap:32px; height:64px; padding:0 20px; background:rgba(20,22,20,.8); backdrop-filter:blur(12px); border-bottom:1px solid #2c312c; } .ds-logo { margin-right:auto; font:700 28px/1 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform:uppercase; letter-spacing:-0.01em; background-image:linear-gradient(90deg,#ffffff 0%,#ffffff 12%,#c9e6a6 45%,#7bc832 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; } .ds-nav a { font:400 15px Inter, sans-serif; color:#a2aaa0; text-decoration:none; transition:color .15s; } .ds-nav a:hover { color:#eef1ec; } .ds-nav .ds-cta { display:inline-flex; align-items:center; height:40px; padding:0 16px; background:#7bc832; color:#0f140c; font-weight:600; font-size:14px; } .ds-nav .ds-cta:hover { background:#9be04f; color:#0f140c; } .ds-nav a:active { opacity:.85; } .ds-nav a:focus-visible, .ds-ann:focus-visible { outline:2px solid #7bc832; outline-offset:3px; }"
     },
     {
-      "name": "Mobile Contact Bar",
+      "name": "App Bar",
       "kind": "nav",
-      "refersTo": "contact-bar",
-      "description": "Fixed bottom bar below 1024px: ghost Call us, paper WhatsApp with leaf dot.",
-      "html": "<div class=\"ds-bar\"><a class=\"ds-bcall\" href=\"#\">Call us</a><a class=\"ds-bwa\" href=\"#\"><span></span>WhatsApp</a></div>",
-      "css": ".ds-bar { display:flex; gap:8px; padding:12px; background:#0f1d14; border-top:1px solid #2a4133; } .ds-bar a { flex:1; display:flex; align-items:center; justify-content:center; gap:8px; height:48px; font:700 16px 'Atkinson Hyperlegible', sans-serif; text-decoration:none; } .ds-bcall { border:1px solid #2a4133; color:#fbfbf7; } .ds-bwa { background:#fbfbf7; color:#1d2230; } .ds-bwa span { width:10px; height:10px; border-radius:9999px; background:#7bc832; } .ds-bar a:hover { filter:brightness(1.08); } .ds-bar a:focus-visible { outline:2px solid #7bc832; outline-offset:3px; } .ds-bar a:active { transform:translateY(1px); }"
+      "refersTo": "app-bar",
+      "description": "Phone-only floating bottom menu with a raised leaf WhatsApp button; marks the section in view.",
+      "html": "<nav class=\"ds-appbar\"><a href=\"#\" aria-current=\"location\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 10 12 3l9 7v11H3z\"/></svg>Home</a><a href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"/></svg>Services</a><a class=\"ds-wa\" href=\"#\" aria-label=\"WhatsApp us\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z\"/></svg></a><a href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"14\"/><path d=\"m10 8 5 3-5 3z\"/></svg>Demos</a><a href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Steps</a></nav>",
+      "css": ".ds-appbar { display:grid; grid-template-columns:repeat(5,1fr); align-items:end; width:370px; height:64px; padding:0 4px; margin-top:24px; background:rgba(27,30,27,.9); backdrop-filter:blur(16px); border:1px solid #2c312c; } .ds-appbar a { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; height:64px; color:#a2aaa0; font:400 11px Inter, sans-serif; text-decoration:none; transition:color .15s; } .ds-appbar a svg { width:22px; height:22px; } .ds-appbar a[aria-current] { color:#eef1ec; } .ds-appbar a[aria-current] svg { color:#7bc832; } .ds-appbar a:hover { color:#eef1ec; } .ds-appbar .ds-wa { position:relative; top:-14px; width:60px; height:60px; margin:0 auto; background:#7bc832; color:#0f140c; box-shadow:0 10px 24px -6px rgba(123,200,50,.5); transition:transform .15s; } .ds-appbar .ds-wa svg { width:26px; height:26px; } .ds-appbar .ds-wa:active { transform:scale(.95); } .ds-appbar a:focus-visible { outline:2px solid #7bc832; outline-offset:3px; }"
+    },
+    {
+      "name": "FAQ Row",
+      "kind": "custom",
+      "refersTo": "faq-row",
+      "description": "Ruled accordion row; the plus rotates to a leaf cross when open.",
+      "html": "<div class=\"ds-faq\"><button class=\"ds-q\" aria-expanded=\"true\">Do I pay before I see the system?<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"/></svg></button><p class=\"ds-a\">No. You see a working demo first, free.</p></div>",
+      "css": ".ds-faq { max-width:760px; border-top:1px solid #2c312c; border-bottom:1px solid #2c312c; background:#141614; } .ds-q { display:flex; align-items:center; justify-content:space-between; gap:16px; width:100%; min-height:68px; padding:12px 0; background:transparent; border:0; color:#eef1ec; text-align:left; font:500 18px Inter, sans-serif; cursor:pointer; } .ds-q svg { width:24px; height:24px; flex-shrink:0; color:#a2aaa0; transition:transform .3s cubic-bezier(.16,1,.3,1), color .3s; } .ds-q[aria-expanded=true] svg { transform:rotate(45deg); color:#7bc832; } .ds-q:hover svg { color:#eef1ec; } .ds-q:active { color:#a2aaa0; } .ds-q:focus-visible { outline:2px solid #7bc832; outline-offset:3px; } .ds-a { margin:0; padding-bottom:22px; font:400 16px/1.5 Inter, sans-serif; color:#a2aaa0; }"
     }
   ],
   "narrative": {
-    "northStar": "The Shop Counter Bill Book",
-    "overview": "Every KandyCoder surface is a page from the carbon bill book that sits on a Kandy shop counter. A dark bottle-green cover holds sheets of white bill paper ruled in carbon blue; under each top sheet lies a pink duplicate carrying a faint blue impression. Headings are printed in condensed caps, entries are written by hand in blue pen, status is a rubber stamp, and sections part along perforated tear lines. The visitor does not read a brochure; they fill in an order and send it.\n\nThe world is deliberately physical and flat: sheets sit on sheets, offset by a few millimetres and a fraction of a degree, never floated on soft shadows. Colour comes from materials (cover, paper, carbon, duplicate) rather than from a brand palette, and the brand green is kept out of the material world so that it reads as the one thing that acts. It rejects the dark-tech SaaS landing page: a headline, two buttons and a row of icon cards.",
+    "northStar": "The Night Studio",
+    "overview": "KandyCoder's homepage is a studio after dark. A near-black charcoal ground with a faint green cast holds tight, confident display type, hairline rules and one bright accent: KandyCoder's own leaf green, the colour of the logo's gradient end. Everything else is snow, fog and shades of night. The work is shown, not described: a framed screen in the hero plays through example systems (POS, online shop, LMS, WhatsApp AI), and every demo card carries its own small working screen. The visitor is meant to feel they have walked into a premium studio that happens to be local.\n\nThe world moves. Hero words rise in one by one, sections slide up as they arrive, a line draws itself through the steps, businesses drift past in a marquee, and on phones the cards swipe and an app-style bottom menu slides up once the visitor starts scrolling. Motion is always a single expo-out curve, always stoppable (tapping a showcase tab stops autoplay; hovering the marquee pauses it), and switches off under reduced motion.\n\nThe only light surfaces in the world are the mock screens, which are illustrations: they hold invented example data (shop items, prices, a chat) and never pose as real client records. Real proof comes from the demo systems in the database; testimonials are not shown because the ones on file are examples.",
     "keyCharacteristics": [
-      "Cover green ground, white paper sheets, carbon-blue rules and handwriting, pink duplicates.",
-      "Condensed uppercase print for headings, Caveat handwriting for anything the customer \"writes\", Atkinson Hyperlegible for reading.",
-      "Square corners everywhere; the only round thing is the green send dot.",
-      "Perforations, ruled lines and stamps instead of cards, dividers and badges.",
-      "No shadows; depth is a second sheet lying underneath."
+      "Charcoal night ground (#141614) with green-cast neutrals; one accent, leaf green (#7bc832).",
+      "Inter Tight 600 display with tight negative tracking; Inter for reading; Barlow Condensed only in the logo.",
+      "Square chrome everywhere; rounded corners live only inside the mock product screens.",
+      "Hairline 1px rules and inset rings instead of filled cards; depth by tone, blur and soft leaf glow.",
+      "Scroll-reveal motion on one expo-out curve; swipe carousels and an app-style bottom bar on phones."
     ],
     "rules": [
-      { "name": "The One Green Dot Rule", "body": "Leaf never fills a surface, a button, a border or text. It is the logo's gradient end, a 10 to 12px dot inside the action that sends to WhatsApp, and the keyboard focus ring on the dark cover. If green appears anywhere else, it is wrong.", "section": "colors" },
-      { "name": "The Materials Not Colours Rule", "body": "Every colour names a thing in the bill book. A new colour needs a new material in the book to justify it; tints of ink by opacity cover secondary text.", "section": "colors" },
-      { "name": "The Print or Pen Rule", "body": "If the business prints it, it is Barlow Condensed caps; if the customer writes it, it is Caveat in carbon blue; if it must be read, it is Atkinson. Never set reading copy in Caveat or Barlow.", "section": "typography" },
-      { "name": "The Sheet Under Sheet Rule", "body": "To lift something, put another sheet under it; never add a shadow, glow or blur.", "section": "elevation" }
+      { "name": "The One Light Rule", "body": "Leaf is the only saturated colour on the night ground. It marks what acts or what is active; it is never a decorative border or a large background except the announcement bar, the services CTA tile and the raised WhatsApp button. Leaf text on night is allowed (8.8:1).", "section": "colors" },
+      { "name": "The Green Cast Rule", "body": "Every neutral carries the same faint green hue as the ground. A new grey is pulled from night, night-2, panel, rule, fog or snow, never a pure or blue-grey.", "section": "colors" },
+      { "name": "The Tight Display Rule", "body": "Headings are Inter Tight 600 at line-height 1.05 with -0.02 to -0.025em tracking; reading copy is never set in Inter Tight or Barlow Condensed.", "section": "typography" },
+      { "name": "The Stage Light Rule", "body": "Only the hero device, demo screens and the WhatsApp action cast shadows, and a soft leaf glow sits only behind the hero device, the closing CTA and the 404 numeral; page chrome, cards and tiles stay flat and use tone and hairlines.", "section": "elevation" },
+      { "name": "The Square Chrome Rule", "body": "If it belongs to the KandyCoder site, its corners are square; if it is drawn inside a mock screen, it may round like the app it imitates.", "section": "shapes" }
     ],
     "dos": [
-      "Do build every new surface from the book's materials: cover (#14251a) ground, paper (#fbfbf7) sheets, carbon (#2b4bb0) rules and writing, duplicate (#e8b9c4) underlays.",
-      "Do join sections of different material with a perforation whose hole colour is the material across the tear.",
-      "Do set headings in uppercase Barlow Condensed 800 at line-height 0.9, customer entries in Caveat carbon, and reading copy in Atkinson Hyperlegible.",
-      "Do put the leaf dot only inside actions that open WhatsApp or send an order.",
-      "Do use stamps for status (Free, Open live demo, Ask for access, Sent), tilted -2 to -8deg with the stamp-ink filter.",
-      "Do keep tap targets at least 44px and keep the fixed Call / WhatsApp bar on screens below 1024px.",
-      "Do honour reduced motion: the tick, tear and smooth scroll all switch off."
+      "Do build on night (#141614) with snow (#eef1ec) and fog (#a2aaa0) text, rule (#2c312c) hairlines, and leaf (#7bc832) for whatever acts or is active.",
+      "Do set headings in Inter Tight 600 at line-height 1.05 and -0.025em, and reading copy in Inter.",
+      "Do keep buttons, cards, tiles and bars square; round only inside mock screens.",
+      "Do animate with the single expo-out curve (cubic-bezier(0.16, 1, 0.3, 1)), reveal sections once on scroll, and switch all of it off under prefers-reduced-motion.",
+      "Do let the visitor stop any autoplay: a tap stops the showcase, hover or focus pauses the marquee.",
+      "Do turn horizontal sets into snap-scroll swipe rails below 1024px, with arrows, dots and a live region where position matters.",
+      "Do keep every tap target at least 44px and the page free of sideways scroll at 320px.",
+      "Do fill mock screens only with invented example data, labelled as example screens."
     ],
     "donts": [
-      "Don't use Leaf (#7bc832) as a fill, border, text or highlight colour.",
-      "Don't add box shadows, glows, background gradients or blurs; layer a sheet underneath instead (the logo's gradient is the one exception).",
-      "Don't round corners on sheets, buttons or inputs.",
-      "Don't build rows of icon cards or a headline-plus-two-buttons SaaS hero.",
-      "Don't set body copy in Caveat or Barlow, or introduce new greys instead of ink at opacity.",
-      "Don't bring back the falling letters hero, intro scramble, snowfall or Santa hat."
+      "Don't introduce a second accent colour or a neutral without the green cast.",
+      "Don't put shadows or glows on chrome, cards or tiles; they belong to the device, demo screens, the WhatsApp action and the closing-CTA and 404 backdrops.",
+      "Don't show testimonials or client names that are not real.",
+      "Don't set Barlow Condensed anywhere but the logo.",
+      "Don't bring back the falling letters hero, the intro scramble or snowfall."
     ]
   }
 }

@@ -1,236 +1,291 @@
 ---
 name: KandyCoder
-description: Any software a business needs, made in Kandy, ordered like a line on a shop counter bill book.
+description: Any software a business needs, made in Kandy, shown as working screens on a dark studio stage.
 colors:
-  cover: "#14251a"
-  cover-deep: "#0f1d14"
-  cover-line: "#2a4133"
-  mist: "#b8c7b8"
-  paper: "#fbfbf7"
-  ink: "#1d2230"
-  ink-lift: "#2a3042"
-  carbon: "#2b4bb0"
-  duplicate: "#e8b9c4"
+  night: "#141614"
+  night-2: "#1b1e1b"
+  panel: "#202420"
+  rule: "#2c312c"
+  snow: "#eef1ec"
+  fog: "#a2aaa0"
   leaf: "#7bc832"
+  leaf-bright: "#9be04f"
+  leaf-ink: "#0f140c"
+  leaf-deep: "#26361a"
+  screen: "#f5f6f3"
+  screen-line: "#e3e6df"
+  screen-ink: "#1a1d1a"
+  bezel: "#0d0f0d"
 typography:
   display:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(3.1rem, 9.5vw, 6rem)"
-    fontWeight: 800
-    lineHeight: 0.9
-    letterSpacing: "0em"
+    fontFamily: "Inter Tight, Inter, system-ui, sans-serif"
+    fontSize: "clamp(2.5rem, 6.4vw, 4.75rem)"
+    fontWeight: 600
+    lineHeight: 1.05
+    letterSpacing: "-0.025em"
   headline:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(2.6rem, 6vw, 4.5rem)"
-    fontWeight: 800
-    lineHeight: 0.92
-    letterSpacing: "0em"
+    fontFamily: "Inter Tight, Inter, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 4.4vw, 3.25rem)"
+    fontWeight: 600
+    lineHeight: 1.05
+    letterSpacing: "-0.025em"
   title:
+    fontFamily: "Inter Tight, Inter, system-ui, sans-serif"
+    fontSize: "20px"
+    fontWeight: 600
+    lineHeight: 1.4
+    letterSpacing: "-0.02em"
+  lead:
+    fontFamily: "Inter, system-ui, sans-serif"
+    fontSize: "18px"
+    fontWeight: 400
+    lineHeight: 1.55
+  body:
+    fontFamily: "Inter, system-ui, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.5
+  body-sm:
+    fontFamily: "Inter, system-ui, sans-serif"
+    fontSize: "15px"
+    fontWeight: 400
+    lineHeight: 1.5
+  label:
+    fontFamily: "Inter, system-ui, sans-serif"
+    fontSize: "12px"
+    fontWeight: 600
+    lineHeight: 1.33
+    letterSpacing: "0.06em"
+  brand:
     fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
     fontSize: "28px"
     fontWeight: 700
     lineHeight: 1
-    letterSpacing: "0em"
-  hand:
-    fontFamily: "Caveat, cursive"
-    fontSize: "28px"
-    fontWeight: 500
-    lineHeight: 1.25
-  body:
-    fontFamily: "Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "18px"
-    fontWeight: 400
-    lineHeight: 1.625
-  body-sm:
-    fontFamily: "Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "16px"
-    fontWeight: 400
-    lineHeight: 1.625
-  label:
-    fontFamily: "Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "12px"
-    fontWeight: 700
-    lineHeight: 1.33
-    letterSpacing: "0.05em"
+    letterSpacing: "-0.01em"
 rounded:
   none: "0px"
+  screen: "8px"
+  bezel: "14px"
   dot: "9999px"
 spacing:
   gutter: "20px"
-  gutter-sm: "32px"
-  stack: "48px"
-  section: "80px"
-  section-lg: "112px"
+  heading-gap: "40px"
+  section: "76px"
+  section-lg: "96px"
+  container: "1200px"
 components:
-  button-send:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
+  button-primary:
+    backgroundColor: "{colors.leaf}"
+    textColor: "{colors.leaf-ink}"
     rounded: "{rounded.none}"
     padding: "0 24px"
-    height: "56px"
-  button-send-hover:
-    backgroundColor: "{colors.ink-lift}"
-  button-call:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
+    height: "52px"
+  button-primary-hover:
+    backgroundColor: "{colors.leaf-bright}"
+  button-ghost:
+    textColor: "{colors.snow}"
     rounded: "{rounded.none}"
-    padding: "0 20px"
-    height: "64px"
-  button-call-hover:
-    textColor: "{colors.carbon}"
-  stamp:
-    textColor: "{colors.carbon}"
-    typography: "{typography.title}"
+    padding: "0 24px"
+    height: "52px"
+  button-ghost-hover:
+    backgroundColor: "{colors.panel}"
+  icon-button:
+    textColor: "{colors.snow}"
     rounded: "{rounded.none}"
-    padding: "6px 12px"
-  order-line:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.carbon}"
-    typography: "{typography.hand}"
-    height: "50px"
-  input-handwritten:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.carbon}"
-    typography: "{typography.hand}"
+    size: "44px"
+  showcase-tab:
+    textColor: "{colors.fog}"
+    rounded: "{rounded.none}"
+    padding: "0 14px"
     height: "44px"
-  nav-call:
-    backgroundColor: "{colors.cover}"
-    textColor: "{colors.paper}"
+  demo-card:
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.snow}"
     rounded: "{rounded.none}"
+    padding: "20px"
+  service-tile:
+    backgroundColor: "{colors.night}"
+    textColor: "{colors.snow}"
+    rounded: "{rounded.none}"
+    padding: "22px"
+  service-tile-hover:
+    backgroundColor: "{colors.night-2}"
+  service-tile-cta:
+    backgroundColor: "{colors.leaf}"
+    textColor: "{colors.leaf-ink}"
+    rounded: "{rounded.none}"
+    padding: "22px"
+  icon-tile:
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.leaf}"
+    rounded: "{rounded.none}"
+    size: "44px"
+  announcement-bar:
+    backgroundColor: "{colors.leaf}"
+    textColor: "{colors.leaf-ink}"
     padding: "10px 16px"
-  contact-bar:
-    backgroundColor: "{colors.cover-deep}"
-    textColor: "{colors.paper}"
-    padding: "12px"
-    height: "48px"
+  site-header:
+    textColor: "{colors.fog}"
+    height: "64px"
+  app-bar:
+    backgroundColor: "{colors.night-2}"
+    textColor: "{colors.fog}"
+    rounded: "{rounded.none}"
+    height: "64px"
+  app-bar-action:
+    backgroundColor: "{colors.leaf}"
+    textColor: "{colors.leaf-ink}"
+    rounded: "{rounded.none}"
+    size: "60px"
+  faq-row:
+    textColor: "{colors.snow}"
+    height: "68px"
 ---
 
 # Design System: KandyCoder
 
 ## Overview
 
-**Creative North Star: "The Shop Counter Bill Book"**
+**Creative North Star: "The Night Studio"**
 
-Every KandyCoder surface is a page from the carbon bill book that sits on a Kandy shop counter. A dark bottle-green cover holds sheets of white bill paper ruled in carbon blue; under each top sheet lies a pink duplicate carrying a faint blue impression. Headings are printed in condensed caps, entries are written by hand in blue pen, status is a rubber stamp, and sections part along perforated tear lines. The visitor does not read a brochure; they fill in an order and send it.
+KandyCoder's homepage is a studio after dark. A near-black charcoal ground with a faint green cast holds tight, confident display type, hairline rules and one bright accent: KandyCoder's own leaf green, the colour of the logo's gradient end. Everything else is snow, fog and shades of night. The work is shown, not described: a framed screen in the hero plays through example systems (POS, online shop, LMS, WhatsApp AI), and every demo card carries its own small working screen. The visitor is meant to feel they have walked into a premium studio that happens to be local.
 
-The world is deliberately physical and flat: sheets sit on sheets, offset by a few millimetres and a fraction of a degree, never floated on soft shadows. Colour comes from materials (cover, paper, carbon, duplicate) rather than from a brand palette, and the brand green is kept out of the material world so that it reads as the one thing that acts. It rejects the dark-tech SaaS landing page: a headline, two buttons and a row of icon cards.
+The world moves. Hero words rise in one by one, sections slide up as they arrive, a line draws itself through the steps, businesses drift past in a marquee, and on phones the cards swipe and an app-style bottom menu slides up once the visitor starts scrolling. Motion is always a single expo-out curve, always stoppable (tapping a showcase tab stops autoplay; hovering the marquee pauses it), and switches off under reduced motion.
+
+The only light surfaces in the world are the mock screens, which are illustrations: they hold invented example data (shop items, prices, a chat) and never pose as real client records. Real proof comes from the demo systems in the database; testimonials are not shown because the ones on file are examples.
 
 **Key Characteristics:**
-- Cover green ground, white paper sheets, carbon-blue rules and handwriting, pink duplicates.
-- Condensed uppercase print for headings, Caveat handwriting for anything the customer "writes", Atkinson Hyperlegible for reading.
-- Square corners everywhere; the only round thing is the green send dot.
-- Perforations, ruled lines and stamps instead of cards, dividers and badges.
-- No shadows; depth is a second sheet lying underneath.
+- Charcoal night ground (#141614) with green-cast neutrals; one accent, leaf green (#7bc832).
+- Inter Tight 600 display with tight negative tracking; Inter for reading; Barlow Condensed only in the logo.
+- Square chrome everywhere; rounded corners live only inside the mock product screens.
+- Hairline 1px rules and inset rings instead of filled cards; depth by tone, blur and soft leaf glow.
+- Scroll-reveal motion on one expo-out curve; swipe carousels and an app-style bottom bar on phones.
 
 ## Colors
 
-A material palette: the book's cover, its paper, its carbon and its duplicate sheet, plus one green signal.
+A night palette of green-tinted charcoals and greys, lit by a single leaf green.
 
 ### Primary
-- **Bottle-Green Cover** (#14251a): the page ground, nav and every dark section. Also the default perforation hole colour where paper meets cover.
-- **Deep Cover** (#0f1d14): the footer, the mobile menu panel and the fixed mobile contact bar; the book's back board.
-- **Cover Seam** (#2a4133): hairline borders on the cover (nav underline, hero definition list rules, ghost call button outline).
-
-### Secondary
-- **Carbon Blue** (#2b4bb0): rules on paper, handwritten entries, pen ticks, stamps, order-sheet title, the highlighted half of a headline, focus rings on paper and text selection.
-- **Duplicate Pink** (#e8b9c4): the sheet lying under the order form, the carbon-copy message preview and the filed-demos register. Never a text colour.
+- **Leaf** (#7bc832): the brand accent and the one thing that acts. Primary buttons, the announcement bar, the services CTA tile, the raised WhatsApp button, active states (showcase tab progress, carousel dot, app-bar icon, steps line and numbers, open FAQ icon), demo category labels, the accented half of the hero headline, marquee dots, text selection and the keyboard focus ring. It is also the logo gradient's end.
+- **Leaf Bright** (#9be04f): hover state of every leaf-filled control only.
+- **Leaf Ink** (#0f140c): text and icons on leaf (9.0:1).
+- **Leaf Deep** (#26361a): secondary text on the leaf CTA tile.
 
 ### Neutral
-- **Bill Paper** (#fbfbf7): top sheets and light sections; the headline colour on the cover.
-- **Counter Ink** (#1d2230): text on paper and the solid send button. Secondary text is the same ink at 70 to 85% opacity, never a new grey.
-- **Ink Lift** (#2a3042): hover state of solid ink buttons only.
-- **Mist** (#b8c7b8): body and secondary text on the cover, nav links at rest.
+- **Night** (#141614): the page ground, tile backgrounds in the services grid, step number plates.
+- **Night 2** (#1b1e1b): the closing CTA band, tile hover, the app-bar body.
+- **Panel** (#202420): demo cards, icon tiles, ghost-button hover.
+- **Rule** (#2c312c): every hairline, border, inset ring, the undrawn steps line and the scrollbar thumb.
+- **Snow** (#eef1ec): headings, primary text, active labels.
+- **Fog** (#a2aaa0): secondary text, nav links at rest, inactive tabs (7.6:1 on night, 6.6:1 on panel).
 
-### Tertiary
-- **Leaf** (#7bc832): the logo gradient end, the single dot inside a send/WhatsApp action, and the focus ring on the cover.
+### Illustration (mock screens only)
+- **Screen** (#f5f6f3), **Screen Line** (#e3e6df), **Screen Ink** (#1a1d1a): the light app UI drawn inside the device frame and demo cards. Pastel product swatches inside these screens are illustration and carry no system meaning.
+- **Bezel** (#0d0f0d): the device frame and demo-art backdrop.
 
 ### Named Rules
-**The One Green Dot Rule.** Leaf never fills a surface, a button, a border or text. It is the logo's gradient end, a 10 to 12px dot inside the action that sends to WhatsApp, and the keyboard focus ring on the dark cover. If green appears anywhere else, it is wrong.
+**The One Light Rule.** Leaf is the only saturated colour on the night ground. It marks what acts or what is active; it is never a decorative border or a large background except the announcement bar, the services CTA tile and the raised WhatsApp button. Leaf text on night is allowed (8.8:1).
 
-**The Materials Not Colours Rule.** Every colour names a thing in the bill book. A new colour needs a new material in the book to justify it; tints of ink by opacity cover secondary text.
+**The Green Cast Rule.** Every neutral carries the same faint green hue as the ground. A new grey is pulled from night, night-2, panel, rule, fog or snow, never a pure or blue-grey.
 
 ## Typography
 
-**Display Font:** Barlow Condensed (fallback Arial Narrow), weights 600/700/800, always uppercase. The printed type of the bill book and the approved logo face.
-**Body Font:** Atkinson Hyperlegible (fallback system-ui), 400/700, for anything the visitor must read quickly on a phone.
-**Hand Font:** Caveat 500/600, for anything written into the book: order lines, form input, the date, step and row numbers, the carbon-copy message.
+**Display Font:** Inter Tight (fallback Inter, system-ui), weights 500/600/700, used at 600 with negative tracking for every heading.
+**Body Font:** Inter (fallback system-ui) for all reading copy, labels and controls.
+**Brand Font:** Barlow Condensed 700, loaded only for the KANDYCODER wordmark.
 
 ### Hierarchy
-- **Display** (800, clamp(3.1rem, 9.5vw, 6rem), line-height 0.9, balanced wrap): the single hero headline.
-- **Headline** (800, clamp(2.6rem, 6vw, 4.5rem), line-height 0.92; the closing slip runs up to 5rem): one per section.
-- **Title** (700, 26 to 30px, line-height 1, uppercase): order-sheet title, demo system names, step names, definition terms (20px), "Demo & quote".
-- **Hand** (Caveat 500, 25 to 28px entries; 44px for step numerals; 22 to 24px for the carbon copy): written entries in carbon blue.
-- **Body** (400, 18px on lg 20px, line-height 1.625, max 34 to 36rem): section intros. **Body-sm** (16px) for row descriptions and step copy; 13 to 15px for notes.
-- **Label** (700, 12px, uppercase, 0.05em tracking, ink at 70 to 85%): printed field labels on the form and register column heads.
+- **Display** (600, clamp(2.5rem, 6.4vw, 4.75rem), line-height 1.05, -0.025em, max 15ch): the hero headline only; its second clause is leaf.
+- **Headline** (600, clamp(2rem, 4.4vw, 3.25rem), line-height 1.05, -0.025em): one per section, centred. The closing CTA runs to clamp(2.1rem, 5vw, 3.75rem); the 404 numeral to 9rem at -0.04em.
+- **Title** (600, 20px, -0.02em; 22px on demo cards): service, step and demo names.
+- **Lead** (400, 17px, 18px from 640px, fog, max 54ch): the hero sub-line.
+- **Body** (400, 16px, fog, max 46 to 52ch): section intros and FAQ answers. FAQ questions are 18px 500 snow.
+- **Body-sm** (400, 15px, fog): card, tile and step copy; nav links.
+- **Label** (600, 12px, uppercase, 0.06em, leaf): the demo category on cards.
 
 ### Named Rules
-**The Print or Pen Rule.** If the business prints it, it is Barlow Condensed caps; if the customer writes it, it is Caveat in carbon blue; if it must be read, it is Atkinson. Never set reading copy in Caveat or Barlow.
+**The Tight Display Rule.** Headings are Inter Tight 600 at line-height 1.05 with -0.02 to -0.025em tracking; reading copy is never set in Inter Tight or Barlow Condensed.
 
 ## Layout
 
-A single centred column, max 1280px, with 20px side gutters (32px from 640px). Sections stack vertically at 80px padding (112px from 1024px); headings sit 48px above their sheet. The hero splits at 1024px into copy and a 560 to 600px order sheet column, the sheet spanning the full hero height; on phones the headline comes first, the sheet directly after, and the definition list moves below the sheet. The demo register is a four-column table at 768px (56px number, system, description, 190px demo) and a two-column number-plus-stack list below. Steps run as one strip: one column, two at 768px, four at 1280px. Breakpoints are Tailwind defaults (640, 768, 1024, 1280). Below 1024px a fixed contact bar sits at the bottom, so the footer carries 112px bottom padding.
+One centred container, max 1200px, with 20px side gutters. Sections open at 76px top padding (96px from 1024px) and are centred: heading block, then content 40px below. The closing CTA sits 110px below the FAQ as a full-bleed night-2 band with 90px vertical padding. The hero is centred text over a device frame up to 980px wide, followed by a full-bleed marquee strip ruled top and bottom.
+
+Below 1024px, demo cards (84% wide, max 380px) and service tiles (74% wide, max 320px) become horizontal snap-scroll rails that bleed to the screen edges with hidden scrollbars. From 1024px, services become a 4-column grid with 1px rule gaps; demo cards keep the rail with arrows and dots on every screen size. Steps stack with a vertical line at 21px on phones and run as four columns on a horizontal line from 1024px. The app bar floats 10px from the sides and bottom (plus safe area) below 1024px, so the footer carries 120px bottom padding there. Breakpoints are Tailwind defaults (640, 768, 1024). The page clips horizontal overflow and has no sideways scroll at 320px.
 
 ## Elevation & Depth
 
-No box shadows anywhere. Depth is physical layering: a duplicate sheet sits beneath the order form, offset 10 to 14px right and 12 to 16px down and turned 0.8deg, and the carbon-copy strip tucks under the form inset 8 to 14px each side. Sections change by material (cover to paper to cover) joined by a perforation.
+Mostly flat and tonal: surfaces separate by stepping night to night-2 to panel and by 1px rule hairlines or inset rings. Lift is reserved for the things that should feel like objects on the stage.
 
-**Shadow Vocabulary:** none.
+**Shadow Vocabulary:**
+- **Stage drop** (`0 40px 80px -30px #000`): the hero device frame. Demo-art windows use the smaller `0 20px 40px -10px #000`.
+- **Leaf lift** (`0 10px 24px -6px rgba(123,200,50,0.5)`): the raised WhatsApp button in the app bar only.
+- **Leaf glow** (radial-gradient closest-side, leaf at 0.14 to 0.22 alpha to transparent): behind the hero device (blurred), the closing CTA and the 404 page.
+- **Inset ring** (`inset 0 0 0 1px var(--color-rule)`; 2px on step numbers): outlines ghost buttons, icon buttons, tabs and icon tiles without changing their size.
+- **Glass**: the sticky header (night at 80%, `backdrop-blur-md`) and the app bar (night-2 at 90%, `backdrop-blur-lg`).
 
 ### Named Rules
-**The Sheet Under Sheet Rule.** To lift something, put another sheet under it; never add a shadow, glow or blur.
+**The Stage Light Rule.** Only the hero device, demo screens and the WhatsApp action cast shadows, and a soft leaf glow sits only behind the hero device, the closing CTA and the 404 numeral; page chrome, cards and tiles stay flat and use tone and hairlines.
 
 ## Shapes
 
-Square corners throughout (0px). The only curve is the 12px leaf dot (10px in the contact bar). Borders are print-weight: 1px seams on the cover, 2px carbon or ink rules on paper, 3px stamp frames, 2px dashed ink between stacked stubs. Signature forms:
-- **Ruled line:** a 1px carbon rule at 22% opacity under each order line and register row.
-- **Perforation:** a 14px strip of 7px holes every 18px, hole colour set to the material on the other side (cover on paper, paper on cover).
-- **Stub perforation:** the vertical version, holes every 18px, between side-by-side stubs.
-- **Stamp:** bordered caps text, rotated -2 to -8deg, roughened by the page-level `#stamp-ink` SVG filter.
+Site chrome is square (0px): buttons, cards, tiles, tabs, the header CTA, the announcement badge, the app bar and its raised button. Round forms are limited to small dots (marquee dots, the three window dots) and everything inside the mock screens, which imitate real app UI: bezel 14px, screen 8px, inner cards 6 to 8px, chat bubbles 10px, progress bars full-round. Borders are 1px rule; the steps line is 2px. Active carousel dots stretch from a 7px square to a 22px bar.
+
+### Named Rules
+**The Square Chrome Rule.** If it belongs to the KandyCoder site, its corners are square; if it is drawn inside a mock screen, it may round like the app it imitates.
 
 ## Components
 
-### Send Button (primary action)
-The only solid button. Ink (#1d2230) block, paper text, bold 18 to 20px Atkinson, 56px tall in the order form and 64px on the closing slip, full width of its column, square. A 12px leaf dot leads the label. Hover lifts to Ink Lift and scales the dot 125%; active nudges 1px down. Labels state where it goes ("Send order on WhatsApp", "Message us on WhatsApp").
+### Primary Button
+Solid leaf, quietly loud. Leaf fill, leaf-ink 16px semibold Inter, 52px tall, 24px horizontal padding, square, often led by a 20px WhatsApp mark. Hover lifts to leaf-bright; press scales to 0.97; focus shows the 2px leaf ring at 3px offset. The desktop header version is 40px tall, 16px padding, 14px text. Labels say where they go ("Get a free demo on WhatsApp", "WhatsApp us").
 
-### Call Button (secondary action)
-Paper ground, 2px ink border, ink text with a stroke phone icon, 64px tall. Hover turns border and text carbon. On the cover, the call link is a 1px seam-bordered ghost (nav) or a seam-bordered half of the contact bar.
+### Ghost Button
+Transparent, snow text, 1px inset rule ring, 52px tall, square, with a trailing arrow or leading phone icon. Hover fills panel.
 
-### Order Sheet (signature)
-A paper form under a perforated top edge, on a rotated duplicate sheet. Header: "Order No. 0001" in carbon title caps over a 2px carbon rule, with the business line and a handwritten date at right. Seven ruled order lines, each a 48 to 50px checkbox row: row number, an 18px square box, the service in Caveat, a short note right-aligned. Ticking draws a hand-stroked carbon tick (300ms). Below: two handwritten inputs, a "Demo & quote" total line with a FREE stamp, the send button, a reassurance line, and the carbon-copy strip on pink showing the live WhatsApp message. Sending tears the perforation away (500ms) and stamps "Sent to WhatsApp".
+### Icon Button
+44px square, inset rule ring, a 16px arrow; used for carousel previous and next. Disabled drops to 40% opacity.
 
-### Handwritten Input
-No box: a 2px ink underline, 44px tall, Caveat 26px carbon entry, Atkinson placeholder at 16px. Focus turns the underline carbon. Labelled by a printed label above.
+### Device Showcase (signature)
+A bezel frame (#0d0f0d, 14px radius, three window dots, stage drop and blurred leaf glow) around a 16:9 light screen that cross-fades (700ms, scale 1.02 to 1) through four example systems every 3.6s. Each screen animates its own content: progress bars fill, chat bubbles arrive in turn. Below sit 44px square tabs with inset rule rings; the active tab is snow with a 2px leaf progress bar that fills over the dwell. Tapping a tab shows that screen and stops autoplay; reduced motion never autoplays.
 
-### Demo Register
-Filed on a duplicate-pink sheet under a perforation, an ink-ruled table of live demos. Each row is one link: Caveat number, system name in title caps (carbon on hover), description, and a status stamp: carbon "Open live demo" or ink "Ask for access" when locked. Hover straightens the stamp.
+### Demo Card
+A swipe card from the database: panel ground, 1px rule border (lighter on hover), a mini mock screen on top, then a leaf category label, a 22px title, fog description, and a 44px "Open live demo" or "Ask for access" line with an arrow that nudges up-right on hover. Arrows and stretch-dots sit centred below; a polite live region announces the current card.
 
-### Step Stubs
-Four stubs on one paper strip separated by stub perforations (dashed rules when stacked). Caveat numeral at 44px in carbon, title caps, ink-75% body.
+### Service Tile
+Night tile with a 44px panel icon tile (leaf line icon, inset ring), 20px title and 15px fog copy, min 220px tall. Swipe cards with rule borders on phones; on desktop a borderless cell in a 4-column grid whose 1px gaps show rule. The last tile is a leaf CTA ("Not sure what you need?") with a leaf-ink arrow tile.
 
-### Closing Slip
-A full-width paper slip with a perforated top edge: headline left, send and call buttons right, location line under.
+### Steps
+Four numbered steps on a 2px rule line. When revealed, a leaf line draws over it (1.6s) and each 44px number plate turns its ring and numeral leaf in turn, 400ms apart.
+
+### FAQ Accordion
+Rule-ruled rows, max 760px, each a 68px-minimum button with an 18px question and a 24px plus that rotates 45deg and turns leaf when open. Answers expand by grid-row transition. Questions and answers are also emitted as FAQPage JSON-LD.
 
 ### Navigation
-72px (80px desktop) cover bar with a seam underline: logo left, Mist links that turn paper with an underline on hover, and a seam-bordered call link. Below 1024px a 44px menu button opens a Deep Cover panel of Barlow caps links. The fixed mobile contact bar pairs a seam-bordered "Call us" with a paper "WhatsApp" button carrying the leaf dot.
+A full-width leaf announcement bar ("FREE" badge in leaf-ink) above a sticky 64px header: night at 80% with backdrop blur, rule underline appearing after 10px of scroll, logo left, fog links at 15px (snow on hover) and a leaf CTA from 1024px; on phones a 44px call icon replaces both.
+
+### App Bar (phones)
+A floating 64px night-2 glass bar, inset 10px, with five slots: Home, Services, a raised 60px leaf WhatsApp button (lifted 14px, leaf lift shadow), Demos, Steps. It slides up (500ms expo-out) after 200px of scroll and marks the section in view: the active label turns snow and its icon leaf.
+
+### Marquee
+A full-bleed strip between rules, edges faded by a mask, listing business types in 17px fog with 6px leaf dots, looping every 32s; pauses on hover or focus; a screen-reader sentence carries the list.
 
 ### Logo
-The approved KANDYCODER wordmark, Barlow Condensed 700 uppercase, gradient white to #c9e6a6 to #7bc832, always on cover. Never recoloured or restyled.
+The approved KANDYCODER wordmark, Barlow Condensed 700 uppercase, -0.01em, gradient white to #c9e6a6 to #7bc832; 28px in header and 404, 24px in the footer. Never recoloured or restyled.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** build every new surface from the book's materials: cover (#14251a) ground, paper (#fbfbf7) sheets, carbon (#2b4bb0) rules and writing, duplicate (#e8b9c4) underlays.
-- **Do** join sections of different material with a perforation whose hole colour is the material across the tear.
-- **Do** set headings in uppercase Barlow Condensed 800 at line-height 0.9, customer entries in Caveat carbon, and reading copy in Atkinson Hyperlegible.
-- **Do** put the leaf dot only inside actions that open WhatsApp or send an order.
-- **Do** use stamps for status (Free, Open live demo, Ask for access, Sent), tilted -2 to -8deg with the stamp-ink filter.
-- **Do** keep tap targets at least 44px and keep the fixed Call / WhatsApp bar on screens below 1024px.
-- **Do** honour reduced motion: the tick, tear and smooth scroll all switch off.
+- **Do** build on night (#141614) with snow (#eef1ec) and fog (#a2aaa0) text, rule (#2c312c) hairlines, and leaf (#7bc832) for whatever acts or is active.
+- **Do** set headings in Inter Tight 600 at line-height 1.05 and -0.025em, and reading copy in Inter.
+- **Do** keep buttons, cards, tiles and bars square; round only inside mock screens.
+- **Do** animate with the single expo-out curve (cubic-bezier(0.16, 1, 0.3, 1)), reveal sections once on scroll, and switch all of it off under prefers-reduced-motion.
+- **Do** let the visitor stop any autoplay: a tap stops the showcase, hover or focus pauses the marquee.
+- **Do** turn horizontal sets into snap-scroll swipe rails below 1024px, with arrows, dots and a live region where position matters.
+- **Do** keep every tap target at least 44px and the page free of sideways scroll at 320px.
+- **Do** fill mock screens only with invented example data, labelled as example screens.
 
 ### Don't:
-- **Don't** use Leaf (#7bc832) as a fill, border, text or highlight colour.
-- **Don't** add box shadows, glows, background gradients or blurs; layer a sheet underneath instead (the logo's gradient is the one exception).
-- **Don't** round corners on sheets, buttons or inputs.
-- **Don't** build rows of icon cards or a headline-plus-two-buttons SaaS hero.
-- **Don't** set body copy in Caveat or Barlow, or introduce new greys instead of ink at opacity.
-- **Don't** bring back the falling letters hero, intro scramble, snowfall or Santa hat.
+- **Don't** introduce a second accent colour or a neutral without the green cast.
+- **Don't** put shadows or glows on chrome, cards or tiles; they belong to the device, demo screens, the WhatsApp action and the closing-CTA and 404 backdrops.
+- **Don't** show testimonials or client names that are not real.
+- **Don't** set Barlow Condensed anywhere but the logo.
+- **Don't** bring back the falling letters hero, the intro scramble or snowfall.
