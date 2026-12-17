@@ -67,7 +67,7 @@ export default function ExpandableServices() {
               The Operating System
             </span>
           </div>
-          <h2 className="text-4xl sm:text-5xl font-bold tracking-tight text-white mb-6">
+          <h2 className="text-4xl sm:text-5xl font-brand font-bold uppercase tracking-normal text-white mb-6">
             Stop duct-taping your business together.
           </h2>
           <p className="text-zinc-400 max-w-2xl text-base sm:text-lg">

@@ -7,6 +7,8 @@ import Projects from "@/components/projects"
 import Testimonials from "@/components/testimonials"
 import { FinalCTA } from "@/components/final-cta"
 import { Footer } from "@/components/footer"
+import { WhyKandyCoder } from "@/components/why-kandycoder"
+import { MobileContactBar } from "@/components/mobile-contact-bar"
 
 export default function Page() {
   return (
@@ -19,12 +21,16 @@ export default function Page() {
       
       <div className="relative z-10">
         <Navbar />
-        <RainingLettersHero />
-        <ExpandableServices />
-        <Projects />
-        <Testimonials />
-        <FinalCTA />
+        <main>
+          <RainingLettersHero />
+          <WhyKandyCoder />
+          <ExpandableServices />
+          <Projects />
+          <Testimonials />
+          <FinalCTA />
+        </main>
         <Footer />
+        <MobileContactBar />
       </div>
     </div>
   )

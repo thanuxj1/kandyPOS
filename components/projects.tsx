@@ -122,7 +122,7 @@ export default function Projects() {
                 Real-World Wins
               </span>
             </div>
-            <h2 className="text-4xl sm:text-5xl font-bold tracking-tight text-white mb-3">
+            <h2 className="text-4xl sm:text-5xl font-brand font-bold uppercase tracking-normal text-white mb-3">
               Built for{" "}
               <span
                 className="bg-clip-text text-transparent"

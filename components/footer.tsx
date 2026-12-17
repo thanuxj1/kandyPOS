@@ -43,7 +43,7 @@ export function Footer() {
 
   return (
     <footer
-      className="relative py-8 px-4"
+      className="relative py-8 px-4 pb-28 lg:pb-8"
       style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}
     >
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">

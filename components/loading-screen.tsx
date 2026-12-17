@@ -103,10 +103,24 @@ export function LoadingScreen() {
   const flickerRef = useRef<ReturnType<typeof setInterval> | null>(null)
   const activeSetRef = useRef<Set<number>>(new Set())
 
-  const titleRef = useRef<HTMLHeadingElement>(null)
+  const titleRef = useRef<HTMLDivElement>(null)
   const phraseTimerRef = useRef<number | null>(null)
 
   const [rainOpacity, setRainOpacity] = useState(0)
+
+  // Show the intro once per browser session, and never for reduced-motion visitors
+  useEffect(() => {
+    try {
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      if (reduce || sessionStorage.getItem("kc_intro_seen")) {
+        setVisible(false)
+        return
+      }
+      sessionStorage.setItem("kc_intro_seen", "1")
+    } catch {
+      // storage blocked: just play the intro
+    }
+  }, [])
 
   useEffect(() => {
     // Fade in rain shortly after mount
@@ -301,17 +315,17 @@ export function LoadingScreen() {
       {/* Centre brand content */}
       <div className="relative z-10 flex flex-col items-center justify-center select-none">
         {/* Scrambling Title */}
-        <h1 
+        <div
           ref={titleRef}
+          aria-hidden="true"
           className="font-brand font-bold text-[13vw] sm:text-7xl md:text-9xl text-white text-center select-none whitespace-nowrap"
           style={{ 
             textShadow: "0 0 40px rgba(0,0,0,0.8)",
             letterSpacing: "-0.02em"
           }}
-          aria-label="Hero title"
         >
           KANDYCODER
-        </h1>
+        </div>
       </div>
     </div>
   )

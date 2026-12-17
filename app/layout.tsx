@@ -7,6 +7,7 @@ import { LenisProvider } from "@/components/providers/lenis-provider"
 import { LoadingScreen } from "@/components/loading-screen"
 import { Snowfall } from "@/components/snowfall"
 import "./globals.css"
+import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, PHONE_E164 } from "@/lib/site"
 
 const outfit = Outfit({ 
   subsets: ["latin"],
@@ -20,23 +21,56 @@ const barlowCondensed = Barlow_Condensed({
 })
 
 export const metadata: Metadata = {
-  title: "KandyCoder | POS & ERP Systems in Kandy, Sri Lanka",
-  description:
-    "KandyCoder builds POS, ERP and AI agent systems for businesses in Kandy and across Sri Lanka. Your business's plug-and-play operating system.",
-  applicationName: "KandyCoder",
-  generator: "v0.app",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  keywords: [
+    "POS system Kandy",
+    "POS system Sri Lanka",
+    "ERP Sri Lanka",
+    "restaurant POS Kandy",
+    "retail billing software Sri Lanka",
+    "software company Kandy",
+    "KandyCoder",
+  ],
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   icons: {
     icon: "/icon.svg",
     apple: "/apple-icon.png",
   },
   openGraph: {
-    title: "KandyCoder | POS & ERP Systems in Kandy, Sri Lanka",
-    description:
-      "POS, ERP and AI agent systems for businesses in Kandy and across Sri Lanka.",
-    siteName: "KandyCoder",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    url: "/",
+    siteName: SITE_NAME,
     locale: "en_LK",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
+}
+
+const businessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${SITE_URL}/#business`,
+  name: SITE_NAME,
+  description: SITE_DESCRIPTION,
+  url: SITE_URL,
+  logo: `${SITE_URL}/apple-icon.png`,
+  image: `${SITE_URL}/opengraph-image`,
+  telephone: PHONE_E164,
+  address: { "@type": "PostalAddress", addressLocality: "Kandy", addressCountry: "LK" },
+  areaServed: [
+    { "@type": "City", name: "Kandy" },
+    { "@type": "Country", name: "Sri Lanka" },
+  ],
+  knowsAbout: ["POS systems", "ERP systems", "AI automation", "Web applications", "E-commerce"],
 }
 
 export default function RootLayout({
@@ -47,9 +81,9 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <head>
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Instrument+Sans:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd) }}
         />
       </head>
       <body className={`${outfit.variable} ${barlowCondensed.variable} ${GeistMono.variable} font-sans antialiased bg-[#0a0a0a] text-zinc-100`}>

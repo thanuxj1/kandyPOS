@@ -72,7 +72,7 @@ export function Navbar() {
         >
           {/* ── Logo ── */}
           <a href="#" className="flex items-center shrink-0 group lg:mr-12">
-            <BrandLogo festive className="text-[22px]" />
+            <BrandLogo festive className="text-[26px]" />
           </a>
 
           {/* ── Desktop nav links ── */}

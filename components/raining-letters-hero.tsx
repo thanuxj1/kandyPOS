@@ -108,7 +108,7 @@ export function RainingLettersHero() {
 
   const containerRef = useRef<HTMLElement>(null)
   const inView = useInView(containerRef, { amount: 0.15 })
-  const titleRef = useRef<HTMLHeadingElement>(null)
+  const titleRef = useRef<HTMLDivElement>(null)
   const scramblerRef = useRef<TextScramble | null>(null)
   const phraseTimerRef = useRef<number | null>(null)
   const spansRef = useRef<(HTMLSpanElement | null)[]>([])
@@ -314,8 +314,8 @@ export function RainingLettersHero() {
   return (
     <section 
       ref={containerRef} 
-      className="relative w-full h-[85vh] sm:h-screen overflow-hidden flex items-center justify-center"
-      aria-label="Animated hero section"
+      className="relative w-full min-h-[100svh] overflow-hidden flex items-center justify-center"
+      aria-labelledby="hero-heading"
       style={{
         WebkitMaskImage: "linear-gradient(to bottom, black 0%, black 80%, transparent 100%)",
         maskImage: "linear-gradient(to bottom, black 0%, black 80%, transparent 100%)",
@@ -348,22 +348,50 @@ export function RainingLettersHero() {
         ))}
       </div>
       
-      <div className="absolute inset-0 z-20 flex flex-col items-center justify-center px-4">
-        <h1 
+      <div className="relative z-20 flex flex-col items-center justify-center px-4 pt-28 pb-24">
+        <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/40 px-4 py-1.5 text-[10px] sm:text-xs font-mono uppercase tracking-[0.12em] sm:tracking-[0.2em] whitespace-nowrap text-zinc-300 backdrop-blur">
+          <span className="h-1.5 w-1.5 rounded-full bg-[#7bc832]" aria-hidden="true" />
+          Software company in Kandy, Sri Lanka
+        </span>
+
+        {/* Decorative rotating word: the real heading is the h1 below */}
+        <div
           ref={titleRef}
-          className="font-black text-[9.5vw] sm:text-6xl md:text-8xl text-white text-center select-none whitespace-nowrap"
-          style={{ 
-            textShadow: "0 0 40px rgba(0,0,0,0.8)",
-            letterSpacing: "-0.02em"
-          }}
-          aria-label="Hero title"
+          aria-hidden="true"
+          className="font-brand font-bold uppercase text-[15vw] sm:text-7xl md:text-9xl leading-none text-white text-center select-none whitespace-nowrap"
+          style={{ textShadow: "0 0 40px rgba(0,0,0,0.8)" }}
         >
           {titleFallback}
+        </div>
+
+        <h1
+          id="hero-heading"
+          className="mt-5 max-w-3xl text-center text-xl sm:text-2xl md:text-3xl font-semibold text-white drop-shadow-lg"
+        >
+          POS, ERP &amp; AI systems for businesses in Kandy and across Sri Lanka
         </h1>
-        
-        <p className="mt-6 text-zinc-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto font-medium text-center shadow-black drop-shadow-lg">
-          Your business&apos;s plug-and-play operating system. ERP, POS, and AI Agents built for Sri Lankan owners who want to move fast, eliminate chaos, and boost their income.
+
+        <p className="mt-4 text-zinc-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto font-medium text-center drop-shadow-lg">
+          KandyCoder builds the plug-and-play software your shop, restaurant or business runs on: faster billing, live stock and less paperwork.
         </p>
+
+        <div className="mt-8 flex flex-col sm:flex-row items-center gap-3">
+          <a
+            href="https://wa.me/94759170323?text=Hi%20KandyCoder%21%20I%27d%20like%20to%20book%20a%20free%20demo."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-12 items-center justify-center rounded-xl px-7 text-sm font-bold text-black shadow-lg shadow-[#7bc832]/20 transition-transform hover:scale-[1.03] active:scale-95"
+            style={{ background: "linear-gradient(to right, #00b4b0, #7bc832)" }}
+          >
+            Book a free demo
+          </a>
+          <a
+            href="#services"
+            className="inline-flex h-12 items-center justify-center rounded-xl border border-white/15 bg-black/40 px-7 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/10"
+          >
+            See what we build
+          </a>
+        </div>
       </div>
 
       <style>{`

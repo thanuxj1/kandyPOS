@@ -74,7 +74,7 @@ export default function Testimonials() {
             </span>
           </div>
 
-          <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-white mb-5">
+          <h2 className="text-4xl sm:text-5xl font-brand font-bold uppercase tracking-normal text-white mb-5">
             What Our Users Say
           </h2>
           <p className="text-zinc-400 text-sm sm:text-base max-w-xl">

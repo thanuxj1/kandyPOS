@@ -2,7 +2,8 @@
 
 import { motion, useInView } from "framer-motion"
 import { useRef } from "react"
-import { Button } from "@/components/ui/button"
+import { Phone, MapPin } from "lucide-react"
+import { WHATSAPP_DEMO, PHONE_TEL, PHONE_DISPLAY } from "@/components/mobile-contact-bar"
 import { BrandLogo } from "@/components/brand-logo"
 
 export function FinalCTA() {
@@ -29,30 +30,35 @@ export function FinalCTA() {
         className="w-full max-w-4xl relative z-10"
       >
         <div className="p-10 sm:p-16 rounded-[32px] border border-white/5 bg-[#0a0a0a] shadow-2xl flex flex-col items-center text-center relative overflow-hidden">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-8 tracking-tight max-w-3xl leading-[1.15]">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-brand font-bold uppercase text-white mb-8 tracking-normal max-w-3xl leading-[1.15]">
             Ready to scale your business with the ultimate Point of Sale?
           </h2>
 
           <a
-            href="https://wa.me/94759170323?text=Hi%20KandyCoder%21%20I%27d%20like%20to%20request%20a%20demo%20of%20your%20POS%20system.%20Please%20let%20me%20know%20the%20available%20times.%20Thank%20you%21"
+            href={WHATSAPP_DEMO}
             target="_blank"
             rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 rounded-xl px-8 h-14 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#00b4b0]/20 hover:scale-105 active:scale-95 transition-all"
+            style={{ background: "linear-gradient(to right, #00b4b0, #7bc832)" }}
           >
-            <Button
-              size="lg"
-              className="rounded-xl px-8 h-14 text-sm sm:text-base font-bold text-white shadow-lg shadow-[#00b4b0]/20 hover:scale-105 active:scale-95 transition-all"
-              style={{ background: "linear-gradient(to right, #00b4b0, #7bc832)" }}
-            >
-              <div className="flex items-center gap-3">
-                {/* KandyCoder brand logo */}
-                <BrandLogo variant="white" className="text-xl" />
-                <div className="w-[1px] h-4 bg-white/30 mx-1" />
-                Request a Demo
-              </div>
-            </Button>
+            {/* KandyCoder brand logo */}
+            <BrandLogo variant="white" className="text-xl" />
+            <span className="w-[1px] h-4 bg-white/30 mx-1" aria-hidden="true" />
+            Book a free demo
           </a>
 
-          <p className="mt-8 text-sm sm:text-base text-zinc-500 font-medium">
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-sm text-zinc-400">
+            <a href={`tel:${PHONE_TEL}`} className="inline-flex items-center gap-2 hover:text-white transition-colors">
+              <Phone className="w-4 h-4 text-[#7bc832]" aria-hidden="true" />
+              {PHONE_DISPLAY}
+            </a>
+            <span className="inline-flex items-center gap-2">
+              <MapPin className="w-4 h-4 text-[#7bc832]" aria-hidden="true" />
+              Kandy, Sri Lanka
+            </span>
+          </div>
+
+          <p className="mt-6 text-sm sm:text-base text-zinc-500 font-medium">
             Join hundreds of businesses across Sri Lanka already streamlining their checkout.
           </p>
         </div>
