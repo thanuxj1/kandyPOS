@@ -44,7 +44,7 @@ export function Hero() {
           <OrderSheet />
         </div>
       </div>
-      <div aria-hidden="true" className="perforation [--hole:#fbfbf7]" />
+      <div aria-hidden="true" className="perforation [--hole:var(--color-paper)]" />
     </section>
   )
 }

@@ -36,7 +36,7 @@ export function HowItWorks() {
               {i > 0 && (
                 <div
                   aria-hidden="true"
-                  className={`perforation absolute inset-x-0 top-0 -translate-y-1/2 [--hole:#14251a] xl:hidden ${i < 2 ? "md:hidden" : ""}`}
+                  className={`perforation absolute inset-x-0 top-0 -translate-y-1/2 [--hole:var(--color-cover)] xl:hidden ${i < 2 ? "md:hidden" : ""}`}
                 />
               )}
               <span className="font-hand text-[44px] leading-none text-carbon" aria-hidden="true">

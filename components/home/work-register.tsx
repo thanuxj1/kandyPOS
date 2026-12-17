@@ -56,7 +56,7 @@ export async function WorkRegister() {
         </div>
 
         <div className="mt-12 bg-duplicate">
-          <div aria-hidden="true" className="perforation [--hole:#fbfbf7]" />
+          <div aria-hidden="true" className="perforation [--hole:var(--color-paper)]" />
           <div className="px-4 pb-4 sm:px-8">
           <div className="mt-4 border-t-2 border-ink">
           <div className="hidden grid-cols-[56px_1.1fr_1.6fr_190px] gap-6 border-b border-ink/40 py-3 text-xs font-bold uppercase tracking-wider text-ink/85 md:grid">
@@ -132,7 +132,7 @@ export async function WorkRegister() {
           </div>
         </div>
       </div>
-      <div aria-hidden="true" className="perforation [--hole:#14251a]" />
+      <div aria-hidden="true" className="perforation [--hole:var(--color-cover)]" />
     </section>
   )
 }

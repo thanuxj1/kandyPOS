@@ -1,7 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Atkinson_Hyperlegible, Barlow_Condensed, Caveat } from "next/font/google"
-import { GeistMono } from "geist/font/mono"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, PHONE_E164 } from "@/lib/site"
@@ -97,7 +96,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd) }}
         />
       </head>
-      <body className={`${atkinson.variable} ${caveat.variable} ${barlowCondensed.variable} ${GeistMono.variable} font-sans antialiased bg-[#14251a] text-[#eef2ea]`}>
+      <body className={`${atkinson.variable} ${caveat.variable} ${barlowCondensed.variable} font-sans antialiased bg-[#14251a] text-[#eef2ea]`}>
         {children}
         <Analytics />
       </body>

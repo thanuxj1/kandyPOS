@@ -7,7 +7,7 @@ export function TearOff() {
     <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-4 bg-cover pb-24 lg:pb-28">
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8">
         <div className="relative bg-paper text-ink">
-          <div className="perforation [--hole:#14251a]" />
+          <div className="perforation [--hole:var(--color-cover)]" />
           <div className="grid gap-10 px-6 pb-10 pt-8 sm:px-10 lg:grid-cols-[1.2fr_1fr] lg:items-end lg:gap-16 lg:px-14 lg:pb-14 lg:pt-12">
             <div>
               <h2 id="contact-heading" className="font-brand text-[clamp(2.6rem,6.5vw,5rem)] font-extrabold uppercase leading-[0.9] [text-wrap:balance]">
@@ -24,7 +24,7 @@ export function TearOff() {
                 href={whatsappLink("Hi KandyCoder! I'd like a free demo.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex h-16 items-center justify-center gap-3 bg-ink px-5 text-lg font-bold text-paper sm:text-xl transition-colors hover:bg-[#2a3042]"
+                className="group flex h-16 items-center justify-center gap-3 bg-ink px-5 text-lg font-bold text-paper sm:text-xl transition-colors hover:bg-ink-lift"
               >
                 <span className="h-3 w-3 rounded-full bg-leaf transition-transform group-hover:scale-125" aria-hidden="true" />
                 Message us on WhatsApp

@@ -31,11 +31,11 @@ function buildMessage(picked: ServiceId[], name: string, business: string) {
 /** A hand-drawn tick, drawn in carbon-blue pen when a line is chosen. */
 function PenTick({ on }: { on: boolean }) {
   return (
-    <svg viewBox="0 0 28 24" className="absolute -left-1 -top-2 h-8 w-8 overflow-visible" aria-hidden="true">
+    <svg viewBox="0 0 28 24" className="absolute -left-1 -top-2 h-8 w-8 overflow-visible text-carbon" aria-hidden="true">
       <path
         d="M3 13 C6 15 8 18 10 21 C14 13 19 6 26 2"
         fill="none"
-        stroke="#2b4bb0"
+        stroke="currentColor"
         strokeWidth="3"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -92,7 +92,7 @@ export function OrderSheet() {
       >
         <div
           aria-hidden="true"
-          className={`perforation origin-left [--hole:#14251a] transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${
+          className={`perforation origin-left [--hole:var(--color-cover)] transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${
             sent ? "-translate-y-4 -rotate-2 opacity-0" : ""
           }`}
         />
@@ -198,7 +198,7 @@ export function OrderSheet() {
 
           <button
             type="submit"
-            className="group mt-5 flex h-14 w-full items-center justify-center gap-3 bg-ink px-6 text-lg font-bold text-paper transition-colors hover:bg-[#2a3042] active:translate-y-px"
+            className="group mt-5 flex h-14 w-full items-center justify-center gap-3 bg-ink px-6 text-lg font-bold text-paper transition-colors hover:bg-ink-lift active:translate-y-px"
           >
             <span className="h-3 w-3 rounded-full bg-leaf transition-transform group-hover:scale-125" aria-hidden="true" />
             {sent ? "Open WhatsApp again" : "Send order on WhatsApp"}

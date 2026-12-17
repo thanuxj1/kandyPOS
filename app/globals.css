@@ -86,6 +86,7 @@
   --color-carbon: #2b4bb0;
   --color-duplicate: #e8b9c4;
   --color-ink: #1d2230;
+  --color-ink-lift: #2a3042;
   --color-leaf: #7bc832;
   --color-mist: #b8c7b8;
   --color-background: var(--background);
@@ -180,7 +181,7 @@ html {
 }
 /* Vertical tear line between stubs */
 @utility stub-perf {
-  background-image: radial-gradient(circle at 7px 9px, #14251a 3.5px, transparent 4px);
+  background-image: radial-gradient(circle at 7px 9px, var(--color-cover) 3.5px, transparent 4px);
   background-size: 14px 18px;
   background-repeat: repeat-y;
   background-position: right top;

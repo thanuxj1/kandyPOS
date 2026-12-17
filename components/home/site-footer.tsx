@@ -26,7 +26,7 @@ export function SiteFooter() {
         </div>
         <ul className="flex flex-wrap gap-x-7 gap-y-2 text-[15px] text-mist">
           <li>
-            <a className="hover:text-paper" href={`tel:${PHONE_E164}`}>
+            <a className="-my-3 inline-flex min-h-11 items-center hover:text-paper" href={`tel:${PHONE_E164}`}>
               {PHONE_DISPLAY}
             </a>
           </li>

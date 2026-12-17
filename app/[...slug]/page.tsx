@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import sql from "@/lib/db"
+import { GeistMono } from "geist/font/mono"
 import AdminDashboard from "@/components/admin-dashboard"
 
 export const dynamic = "force-dynamic"
@@ -35,5 +36,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CatchAllPage({ params }: Props) {
   const { slug } = await params
   if (!(await isAdminSlug(slug))) notFound()
-  return <AdminDashboard />
+  // The code font is only used here, so only the admin page downloads it.
+  return (
+    <div className={GeistMono.variable}>
+      <AdminDashboard />
+    </div>
+  )
 }

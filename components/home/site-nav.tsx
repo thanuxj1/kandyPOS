@@ -25,7 +25,7 @@ export function SiteNav() {
   return (
     <header className="relative z-40 border-b border-cover-line bg-cover">
       <nav aria-label="Main" className="mx-auto flex h-[72px] max-w-[1280px] items-center justify-between px-5 sm:px-8 lg:h-20">
-        <a href="/" aria-label="KandyCoder home" className="shrink-0">
+        <a href="/" aria-label="KandyCoder home" className="flex min-h-11 shrink-0 items-center">
           <BrandLogo className="text-[28px] lg:text-[32px]" />
         </a>
 
