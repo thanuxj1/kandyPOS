@@ -1,27 +1,27 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Atkinson_Hyperlegible, Barlow_Condensed, Caveat } from "next/font/google"
+import { Barlow_Condensed, Inter, Inter_Tight } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { SITE_URL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION, PHONE_E164 } from "@/lib/site"
 
-const atkinson = Atkinson_Hyperlegible({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-atkinson",
+  variable: "--font-inter",
   display: "swap",
 })
 
-const caveat = Caveat({
+const interTight = Inter_Tight({
   subsets: ["latin"],
-  weight: ["500", "600"],
-  variable: "--font-caveat",
+  weight: ["500", "600", "700"],
+  variable: "--font-inter-tight",
   display: "swap",
 })
 
+// Only for the KANDYCODER logo
 const barlowCondensed = Barlow_Condensed({
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
+  weight: ["700", "800"],
   variable: "--font-barlow-condensed",
   display: "swap",
 })
@@ -96,7 +96,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd) }}
         />
       </head>
-      <body className={`${atkinson.variable} ${caveat.variable} ${barlowCondensed.variable} font-sans antialiased bg-[#14251a] text-[#eef2ea]`}>
+      <body className={`${inter.variable} ${interTight.variable} ${barlowCondensed.variable} font-sans antialiased bg-night text-snow`}>
         {children}
         <Analytics />
       </body>

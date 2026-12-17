@@ -75,20 +75,23 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-atkinson), system-ui, sans-serif;
-  --font-hand: var(--font-caveat), cursive;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-inter-tight), var(--font-inter), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), 'Geist Mono Fallback', monospace;
   --font-brand: var(--font-barlow-condensed), 'Arial Narrow', sans-serif;
-  --color-cover: #14251a;
-  --color-cover-deep: #0f1d14;
-  --color-cover-line: #2a4133;
-  --color-paper: #fbfbf7;
-  --color-carbon: #2b4bb0;
-  --color-duplicate: #e8b9c4;
-  --color-ink: #1d2230;
-  --color-ink-lift: #2a3042;
+  --color-night: #141614;
+  --color-night-2: #1b1e1b;
+  --color-panel: #202420;
+  --color-rule: #2c312c;
+  --color-snow: #eef1ec;
+  --color-fog: #a2aaa0;
   --color-leaf: #7bc832;
-  --color-mist: #b8c7b8;
+  --color-leaf-bright: #9be04f;
+  --color-leaf-ink: #0f140c;
+  --color-leaf-deep: #26361a;
+  --color-screen: #f5f6f3;
+  --color-screen-line: #e3e6df;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -142,47 +145,96 @@
   }
 }
 
-/* KandyCoder bill-book world */
+/* KandyCoder night world */
 ::selection {
-  background: #2b4bb0;
-  color: #fbfbf7;
+  background: #7bc832;
+  color: #0f140c;
 }
 html {
   scroll-behavior: smooth;
-  scrollbar-color: #2a4133 #0f1d14;
-}
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+  scrollbar-color: #2c312c #141614;
 }
 :focus-visible {
   outline: 2px solid #7bc832;
   outline-offset: 3px;
 }
-.paper :focus-visible {
-  outline-color: #2b4bb0;
+
+@keyframes kc-rise {
+  from { opacity: 0; transform: translateY(0.5em); }
+  to { opacity: 1; transform: none; }
 }
-/* Ruled bill paper: carbon-blue rules on white */
-.ruled {
-  background-image: linear-gradient(to bottom, transparent calc(100% - 1px), rgb(43 75 176 / 0.22) calc(100% - 1px));
+@keyframes kc-marquee {
+  to { transform: translateX(-50%); }
 }
-/* Perforation: a row of punched holes along a tear line */
-.perforation {
-  height: 14px;
-  background-image: radial-gradient(circle at 7px 7px, var(--hole, #14251a) 3.5px, transparent 4px);
-  background-size: 18px 14px;
-  background-repeat: repeat-x;
+@keyframes kc-fill {
+  from { width: 0; }
+  to { width: 100%; }
+}
+/* Hero entrance: words and blocks rise in on load */
+.kc-rise {
+  animation: kc-rise 0.9s var(--ease-out-expo) both;
+}
+/* Sections slide in as they scroll into view (only when scripts can reveal them) */
+@media (scripting: enabled) {
+  .kc-reveal:not([data-in]) {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+.kc-reveal {
+  transition: opacity 0.9s var(--ease-out-expo), transform 0.9s var(--ease-out-expo);
+}
+.kc-marquee-track {
+  animation: kc-marquee 32s linear infinite;
+}
+.kc-marquee:hover .kc-marquee-track,
+.kc-marquee:focus-within .kc-marquee-track {
+  animation-play-state: paused;
+}
+.kc-tab-progress {
+  animation: kc-fill var(--kc-dwell, 3600ms) linear forwards;
+}
+.kc-no-scrollbar {
+  scrollbar-width: none;
+}
+.kc-no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
-/* Rubber-stamp ink: uneven edges from the #stamp-ink filter in the page */
-.stamp {
-  filter: url(#stamp-ink);
+/* Mock product screens drawn in the hero and on demo cards */
+.kc-bar-fill {
+  width: 0;
+  transition: width 1.2s var(--ease-out-expo) 0.3s;
 }
-/* Vertical tear line between stubs */
-@utility stub-perf {
-  background-image: radial-gradient(circle at 7px 9px, var(--color-cover) 3.5px, transparent 4px);
-  background-size: 14px 18px;
-  background-repeat: repeat-y;
-  background-position: right top;
+[data-active] .kc-bar-fill {
+  width: var(--w);
+}
+.kc-msg {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.5s var(--ease-out-expo), transform 0.5s var(--ease-out-expo);
+}
+[data-active] .kc-msg {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .kc-rise,
+  .kc-marquee-track,
+  .kc-tab-progress {
+    animation: none;
+  }
+  .kc-reveal,
+  .kc-bar-fill,
+  .kc-msg {
+    transition: none;
+  }
+  .kc-reveal:not([data-in]) {
+    opacity: 1;
+    transform: none;
+  }
 }

@@ -18,21 +18,26 @@ export function SiteFooter() {
   }, [])
 
   return (
-    <footer className="border-t border-cover-line bg-cover-deep pb-28 lg:pb-0">
-      <div className="mx-auto flex max-w-[1280px] flex-col gap-6 px-5 py-10 sm:px-8 md:flex-row md:items-center md:justify-between">
+    <footer className="border-t border-rule pb-[120px] lg:pb-0">
+      <div className="mx-auto flex max-w-[1200px] flex-col gap-5 px-5 py-10 md:flex-row md:items-center md:justify-between">
         <div>
-          <BrandLogo className="text-[26px]" />
-          <p className="mt-2 text-sm text-mist">Software company in Kandy, Sri Lanka.</p>
+          <BrandLogo className="text-[24px]" />
+          <p className="mt-2 text-sm text-fog">Software company in Kandy, Sri Lanka.</p>
         </div>
-        <ul className="flex flex-wrap gap-x-7 gap-y-2 text-[15px] text-mist">
+        <ul className="flex flex-wrap items-center gap-x-7 gap-y-1 text-sm text-fog">
           <li>
-            <a className="-my-3 inline-flex min-h-11 items-center hover:text-paper" href={`tel:${PHONE_E164}`}>
+            <a className="inline-flex min-h-11 items-center transition-colors hover:text-snow" href={`tel:${PHONE_E164}`}>
               {PHONE_DISPLAY}
             </a>
           </li>
           {facebook && (
             <li>
-              <a className="hover:text-paper" href={facebook} target="_blank" rel="noopener noreferrer">
+              <a
+                className="inline-flex min-h-11 items-center transition-colors hover:text-snow"
+                href={facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Facebook
               </a>
             </li>
