@@ -31,10 +31,13 @@ export function TearOff() {
               </a>
               <a
                 href={`tel:${PHONE_E164}`}
-                className="flex h-16 items-center justify-center gap-3 border-2 border-ink px-5 text-lg font-bold sm:text-xl transition-colors hover:border-carbon hover:text-carbon"
+                className="flex h-16 items-center justify-center gap-3 whitespace-nowrap border-2 border-ink px-4 text-lg font-bold sm:text-xl transition-colors hover:border-carbon hover:text-carbon"
               >
-                <Phone className="h-5 w-5" aria-hidden="true" />
-                Call {PHONE_DISPLAY}
+                <Phone className="h-5 w-5 shrink-0" aria-hidden="true" />
+                <span>
+                  <span className="max-[359px]:sr-only">Call </span>
+                  {PHONE_DISPLAY}
+                </span>
               </a>
               <p className="flex items-center justify-center gap-2 pt-1 text-ink/65">
                 <MapPin className="h-4 w-4" aria-hidden="true" /> Kandy, Sri Lanka

@@ -7,7 +7,7 @@ export const SITE_DESCRIPTION =
   "KandyCoder is a software company in Kandy, Sri Lanka. We build POS and billing, ERP, websites, online shops, LMS, CMS and WhatsApp AI agents, set up and supported in person. Book a free demo."
 export const PHONE_E164 = "+94759170323"
 
-export const PHONE_DISPLAY = "075 917 0323"
+export const PHONE_DISPLAY = "+94 75 917 0323"
 export const WHATSAPP_NUMBER = "94759170323"
 
 /** A wa.me link with a prefilled message. */
