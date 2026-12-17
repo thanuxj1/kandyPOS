@@ -75,9 +75,19 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-outfit), 'Outfit Fallback', sans-serif;
+  --font-sans: var(--font-atkinson), system-ui, sans-serif;
+  --font-hand: var(--font-caveat), cursive;
   --font-mono: var(--font-geist-mono), 'Geist Mono Fallback', monospace;
   --font-brand: var(--font-barlow-condensed), 'Arial Narrow', sans-serif;
+  --color-cover: #14251a;
+  --color-cover-deep: #0f1d14;
+  --color-cover-line: #2a4133;
+  --color-paper: #fbfbf7;
+  --color-carbon: #2b4bb0;
+  --color-duplicate: #e8b9c4;
+  --color-ink: #1d2230;
+  --color-leaf: #7bc832;
+  --color-mist: #b8c7b8;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -129,4 +139,49 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* KandyCoder bill-book world */
+::selection {
+  background: #2b4bb0;
+  color: #fbfbf7;
+}
+html {
+  scroll-behavior: smooth;
+  scrollbar-color: #2a4133 #0f1d14;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+:focus-visible {
+  outline: 2px solid #7bc832;
+  outline-offset: 3px;
+}
+.paper :focus-visible {
+  outline-color: #2b4bb0;
+}
+/* Ruled bill paper: carbon-blue rules on white */
+.ruled {
+  background-image: linear-gradient(to bottom, transparent calc(100% - 1px), rgb(43 75 176 / 0.22) calc(100% - 1px));
+}
+/* Perforation: a row of punched holes along a tear line */
+.perforation {
+  height: 14px;
+  background-image: radial-gradient(circle at 7px 7px, var(--hole, #14251a) 3.5px, transparent 4px);
+  background-size: 18px 14px;
+  background-repeat: repeat-x;
+}
+
+/* Rubber-stamp ink: uneven edges from the #stamp-ink filter in the page */
+.stamp {
+  filter: url(#stamp-ink);
+}
+/* Vertical tear line between stubs */
+@utility stub-perf {
+  background-image: radial-gradient(circle at 7px 9px, #14251a 3.5px, transparent 4px);
+  background-size: 14px 18px;
+  background-repeat: repeat-y;
+  background-position: right top;
 }
