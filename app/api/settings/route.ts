@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import sql from '@/lib/db'
+import { requireAdmin } from '@/lib/admin-auth'
 
 async function ensureTable() {
   await sql`
@@ -28,6 +29,9 @@ export async function GET() {
 
 // POST /api/settings — upsert one or more { key: value } pairs
 export async function POST(req: Request) {
+  const denied = requireAdmin(req)
+  if (denied) return denied
+
   try {
     await ensureTable()
     const body = await req.json() as Record<string, string>

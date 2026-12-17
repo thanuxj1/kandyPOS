@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import sql from '@/lib/db'
+import { requireAdmin } from '@/lib/admin-auth'
 
 // ── Seed data (the current hardcoded testimonials) ─────────────────────────
 const SEED_TESTIMONIALS = [
@@ -56,6 +57,9 @@ export async function GET() {
 
 // POST /api/testimonials — create or update (upsert by id)
 export async function POST(req: Request) {
+  const denied = requireAdmin(req)
+  if (denied) return denied
+
   try {
     await ensureTable()
     const body = await req.json()
@@ -87,6 +91,9 @@ export async function POST(req: Request) {
 
 // DELETE /api/testimonials?id=xxx
 export async function DELETE(req: Request) {
+  const denied = requireAdmin(req)
+  if (denied) return denied
+
   try {
     await ensureTable()
     const { searchParams } = new URL(req.url)

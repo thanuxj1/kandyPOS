@@ -33,6 +33,7 @@ export default function AdminDashboard() {
   const [passcode, setPasscode] = useState("")
   const [isAuthenticated, setIsAuthenticated] = useState(false)
   const [authError, setAuthError] = useState("")
+  const [loggingIn, setLoggingIn] = useState(false)
 
   // Dashboard Tabs
   const [activeTab, setActiveTab] = useState<"projects" | "testimonials" | "settings">("projects")
@@ -109,15 +110,41 @@ export default function AdminDashboard() {
     loadAll()
   }, [isAuthenticated])
 
-  const handleLogin = (e: React.FormEvent) => {
+  // Restore an existing session (httpOnly cookie) on load
+  useEffect(() => {
+    fetch("/api/admin/session", { cache: "no-store" })
+      .then((res) => res.json())
+      .then((data) => { if (data?.authenticated) setIsAuthenticated(true) })
+      .catch(() => {})
+  }, [])
+
+  const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault()
-    const adminPasscode = process.env.NEXT_PUBLIC_ADMIN_PASSCODE || "kandypos123"
-    if (adminPasscode && passcode === adminPasscode) {
-      setIsAuthenticated(true)
-      setAuthError("")
-    } else {
-      setAuthError("Incorrect passcode. Please try again.")
+    setLoggingIn(true)
+    try {
+      const res = await fetch("/api/admin/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ passcode }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (res.ok && data?.authenticated) {
+        setIsAuthenticated(true)
+        setAuthError("")
+        setPasscode("")
+      } else {
+        setAuthError(data?.error || "Incorrect passcode. Please try again.")
+      }
+    } catch {
+      setAuthError("Could not reach the server. Please try again.")
+    } finally {
+      setLoggingIn(false)
     }
+  }
+
+  const handleLogout = async () => {
+    await fetch("/api/admin/logout", { method: "POST" }).catch(() => {})
+    setIsAuthenticated(false)
   }
 
   // ── Helpers ────────────────────────────────────────────────────────────────
@@ -368,9 +395,10 @@ export default function AdminDashboard() {
 
             <Button
               type="submit"
+              disabled={loggingIn}
               className="w-full bg-gradient-to-r from-cyan-500 to-green-500 text-black hover:opacity-90 font-bold py-6 rounded-xl text-xs sm:text-sm tracking-wide"
             >
-              Authenticate Portal
+              {loggingIn ? "Checking…" : "Authenticate Portal"}
             </Button>
           </form>
 
@@ -404,6 +432,13 @@ export default function AdminDashboard() {
                 Go to Homepage
               </Button>
             </a>
+            <Button
+              variant="outline"
+              onClick={handleLogout}
+              className="rounded-xl px-4 text-xs bg-zinc-950 hover:bg-zinc-900 border-zinc-850 text-zinc-400 hover:text-white py-4"
+            >
+              Log out
+            </Button>
           </div>
         </div>
 

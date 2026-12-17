@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
-import { X, Settings } from "lucide-react"
+import { X } from "lucide-react"
 import { useLenis } from "@studio-freight/react-lenis"
 import { BrandLogo } from "@/components/brand-logo"
 
@@ -15,18 +15,8 @@ const navItems = [
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
-  const [adminPath,  setAdminPath]  = useState("admin")
   const [scrolled,   setScrolled]   = useState(false)
   const lenis = useLenis()
-
-  useEffect(() => {
-    fetch("/api/settings")
-      .then((res) => res.json())
-      .then((data) => {
-        if (data?.admin_path) setAdminPath(data.admin_path)
-      })
-      .catch(() => {})
-  }, [])
 
   useEffect(() => {
     const fn = () => setScrolled(window.scrollY > 10)
@@ -99,15 +89,8 @@ export function Navbar() {
             ))}
           </nav>
 
-          {/* ── Desktop right — admin + CTA ── */}
+          {/* ── Desktop right — CTA ── */}
           <div className="hidden lg:flex items-center gap-5 shrink-0 ml-8 lg:ml-12">
-            <a
-              href={`/${adminPath}`}
-              className="flex items-center p-1.5 text-zinc-500 hover:text-zinc-200 transition-colors rounded-full"
-              title="Admin"
-            >
-              <Settings className="w-4 h-4" />
-            </a>
             <a
               href="https://wa.me/94759170323?text=Hi%20KandyCoder%21%20I%27d%20like%20to%20request%20a%20demo%20of%20your%20POS%20system.%20Please%20let%20me%20know%20the%20available%20times.%20Thank%20you%21"
               target="_blank"
@@ -174,14 +157,6 @@ export function Navbar() {
               ))}
 
               <div className="mt-8 flex flex-col gap-3">
-                <a
-                  href={`/${adminPath}`}
-                  onClick={() => setMobileOpen(false)}
-                  className="flex items-center gap-2 text-sm text-zinc-500 hover:text-white transition-colors py-2"
-                >
-                  <Settings className="w-4 h-4" />
-                  Admin Dashboard
-                </a>
                 <a
                   href="https://wa.me/94759170323?text=Hi%20KandyCoder%21%20I%27d%20like%20to%20get%20in%20touch%20with%20your%20team.%20Could%20you%20please%20assist%20me%3F%20Thank%20you%21"
                   target="_blank"
