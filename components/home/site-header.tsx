@@ -44,7 +44,7 @@ export function SiteHeader() {
     >
       <nav aria-label="Main" className="mx-auto flex h-16 max-w-[1200px] items-center justify-between px-5">
         <a href="#top" aria-label="KandyCoder home" className="flex min-h-11 items-center">
-          <BrandLogo className="text-[28px]" />
+          <BrandLogo showMaker className="text-[28px]" />
         </a>
 
         <ul className="hidden items-center gap-8 text-[15px] text-fog lg:flex">

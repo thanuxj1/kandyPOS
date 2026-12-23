@@ -1,4 +1,6 @@
 import { AppBar } from "@/components/home/app-bar"
+import { Builder } from "@/components/home/builder"
+import { Clients } from "@/components/home/clients"
 import { Faq } from "@/components/home/faq"
 import { FinalCta } from "@/components/home/final-cta"
 import { Hero } from "@/components/home/hero"
@@ -24,9 +26,11 @@ export default function Page() {
       <SiteHeader />
       <main id="main">
         <Hero />
+        <Clients />
         <Work />
         <Services />
         <Steps />
+        <Builder />
         <Faq />
         <FinalCta />
       </main>

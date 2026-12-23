@@ -30,7 +30,7 @@ Confirmed by the owner, all four are true:
 
 ## Operating Context
 
-Visitors compare options on a phone between customers, or at a desk after hours. The conversation moves to WhatsApp (+94 75 917 0323) quickly. Demo systems are live web apps the visitor can open.
+Visitors compare options on a phone between customers, or at a desk after hours. The conversation moves to WhatsApp (+94 70 703 5550) quickly. Demo systems are live web apps the visitor can open.
 
 ## Capabilities and Constraints
 
@@ -41,7 +41,7 @@ Visitors compare options on a phone between customers, or at a desk after hours.
   - Road House clothing: clothing shop web app with WhatsApp ordering.
   - Hotel POS: POS with ERP modules and room reservations.
   - Cafe POS: budget POS for cafes and small restaurants.
-- Contact: WhatsApp and phone +94 75 917 0323; location Kandy, Sri Lanka.
+- Contact: WhatsApp and phone +94 70 703 5550; location Kandy, Sri Lanka.
 - Undecided: pricing, domain (kandycoder.lk planned), Sinhala version of the site.
 
 ## Brand Commitments

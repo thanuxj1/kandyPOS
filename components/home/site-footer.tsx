@@ -21,7 +21,7 @@ export function SiteFooter() {
     <footer className="border-t border-rule pb-[120px] lg:pb-0">
       <div className="mx-auto flex max-w-[1200px] flex-col gap-5 px-5 py-10 md:flex-row md:items-center md:justify-between">
         <div>
-          <BrandLogo className="text-[24px]" />
+          <BrandLogo showMaker className="text-[24px]" />
           <p className="mt-2 text-sm text-fog">Software company in Kandy, Sri Lanka.</p>
         </div>
         <ul className="flex flex-wrap items-center gap-x-7 gap-y-1 text-sm text-fog">
